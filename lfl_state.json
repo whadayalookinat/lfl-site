@@ -1,20 +1,20 @@
 {
   "games": [
     {
-      "away_score": "28",
+      "away_score": "35",
       "away_team": "New England Patriots",
       "home_score": "10",
       "home_team": "Los Angeles Chargers",
       "status_description": "In Progress",
-      "status_detail": "15:00 - 4th"
+      "status_detail": "9:29 - 4th"
     },
     {
-      "away_score": "7",
+      "away_score": "17",
       "away_team": "Washington Commanders",
       "home_score": "7",
       "home_team": "Arizona Cardinals",
       "status_description": "In Progress",
-      "status_detail": "4:07 - 3rd"
+      "status_detail": "7:26 - 4th"
     },
     {
       "away_score": "9",
