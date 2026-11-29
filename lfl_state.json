@@ -1,14 +1,6 @@
 {
   "games": [
     {
-      "away_score": "5",
-      "away_team": "Denver Broncos",
-      "home_score": "27",
-      "home_team": "Pittsburgh Steelers",
-      "status_description": "Final",
-      "status_detail": "Final"
-    },
-    {
       "away_score": "13",
       "away_team": "Green Bay Packers",
       "home_score": "26",
@@ -37,6 +29,14 @@
       "away_team": "Kansas City Chiefs",
       "home_score": "13",
       "home_team": "Buffalo Bills",
+      "status_description": "Final",
+      "status_detail": "Final"
+    },
+    {
+      "away_score": "5",
+      "away_team": "Denver Broncos",
+      "home_score": "27",
+      "home_team": "Pittsburgh Steelers",
       "status_description": "Final",
       "status_detail": "Final"
     },
