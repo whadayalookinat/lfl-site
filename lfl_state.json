@@ -5,8 +5,8 @@
       "away_team": "Las Vegas Raiders",
       "home_score": "13",
       "home_team": "Cleveland Browns",
-      "status_description": "In Progress",
-      "status_detail": "1:15 - 4th"
+      "status_description": "Final",
+      "status_detail": "Final"
     },
     {
       "away_score": "9",
@@ -181,8 +181,8 @@
       "wins": 7
     },
     {
-      "losses": 4,
-      "payoff": 2,
+      "losses": 5,
+      "payoff": 4,
       "player": "Davey",
       "team": "Cleveland Browns",
       "ties": 0,
@@ -226,7 +226,7 @@
       "player": "Corey",
       "team": "Las Vegas Raiders",
       "ties": 0,
-      "wins": 4
+      "wins": 5
     },
     {
       "losses": 7,
