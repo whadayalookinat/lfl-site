@@ -1,6 +1,14 @@
 {
   "games": [
     {
+      "away_score": "0",
+      "away_team": "Las Vegas Raiders",
+      "home_score": "0",
+      "home_team": "Cleveland Browns",
+      "status_description": "In Progress",
+      "status_detail": "6:46 - 1st"
+    },
+    {
       "away_score": "9",
       "away_team": "New Orleans Saints",
       "home_score": "19",
@@ -63,14 +71,6 @@
       "home_team": "Arizona Cardinals",
       "status_description": "Final",
       "status_detail": "Final"
-    },
-    {
-      "away_score": "0",
-      "away_team": "Las Vegas Raiders",
-      "home_score": "0",
-      "home_team": "Cleveland Browns",
-      "status_description": "In Progress",
-      "status_detail": "12:27 - 1st"
     },
     {
       "away_score": "13",
