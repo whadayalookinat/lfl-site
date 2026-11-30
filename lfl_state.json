@@ -1,14 +1,6 @@
 {
   "games": [
     {
-      "away_score": "27",
-      "away_team": "Washington Commanders",
-      "home_score": "17",
-      "home_team": "Arizona Cardinals",
-      "status_description": "In Progress",
-      "status_detail": "1:49 - 4th"
-    },
-    {
       "away_score": "9",
       "away_team": "New Orleans Saints",
       "home_score": "19",
@@ -65,12 +57,20 @@
       "status_detail": "Final"
     },
     {
+      "away_score": "27",
+      "away_team": "Washington Commanders",
+      "home_score": "17",
+      "home_team": "Arizona Cardinals",
+      "status_description": "Final",
+      "status_detail": "Final"
+    },
+    {
       "away_score": "0",
       "away_team": "Las Vegas Raiders",
       "home_score": "0",
       "home_team": "Cleveland Browns",
-      "status_description": "Scheduled",
-      "status_detail": "11/29 - 8:20 PM EST"
+      "status_description": "In Progress",
+      "status_detail": "12:27 - 1st"
     },
     {
       "away_score": "13",
@@ -210,7 +210,7 @@
       "player": "Mike",
       "team": "Washington Commanders",
       "ties": 1,
-      "wins": 4
+      "wins": 5
     },
     {
       "losses": 7,
@@ -263,14 +263,6 @@
     {
       "losses": 8,
       "payoff": 10,
-      "player": "Joselyn",
-      "team": "Arizona Cardinals",
-      "ties": 0,
-      "wins": 3
-    },
-    {
-      "losses": 8,
-      "payoff": 10,
       "player": "Gene",
       "team": "Atlanta Falcons",
       "ties": 0,
@@ -281,6 +273,14 @@
       "payoff": 10,
       "player": "Melissa & Scott",
       "team": "New Orleans Saints",
+      "ties": 0,
+      "wins": 3
+    },
+    {
+      "losses": 9,
+      "payoff": 12,
+      "player": "Joselyn",
+      "team": "Arizona Cardinals",
       "ties": 0,
       "wins": 3
     },
