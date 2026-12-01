@@ -5,8 +5,8 @@
       "away_team": "Carolina Panthers",
       "home_score": "20",
       "home_team": "Tampa Bay Buccaneers",
-      "status_description": "In Progress",
-      "status_detail": "2:00 - 4th"
+      "status_description": "Final",
+      "status_detail": "Final"
     },
     {
       "away_score": "13",
@@ -183,6 +183,14 @@
     {
       "losses": 5,
       "payoff": 4,
+      "player": "Leslie",
+      "team": "Carolina Panthers",
+      "ties": 0,
+      "wins": 6
+    },
+    {
+      "losses": 5,
+      "payoff": 4,
       "player": "Davey",
       "team": "Cleveland Browns",
       "ties": 0,
@@ -195,14 +203,6 @@
       "team": "Green Bay Packers",
       "ties": 0,
       "wins": 6
-    },
-    {
-      "losses": 5,
-      "payoff": 4,
-      "player": "Leslie",
-      "team": "Carolina Panthers",
-      "ties": 0,
-      "wins": 5
     },
     {
       "losses": 5,
@@ -237,14 +237,6 @@
       "wins": 4
     },
     {
-      "losses": 7,
-      "payoff": 8,
-      "player": "Angel",
-      "team": "Tampa Bay Buccaneers",
-      "ties": 0,
-      "wins": 3
-    },
-    {
       "losses": 8,
       "payoff": 10,
       "player": "JohnB",
@@ -273,6 +265,14 @@
       "payoff": 10,
       "player": "Melissa & Scott",
       "team": "New Orleans Saints",
+      "ties": 0,
+      "wins": 3
+    },
+    {
+      "losses": 8,
+      "payoff": 10,
+      "player": "Angel",
+      "team": "Tampa Bay Buccaneers",
       "ties": 0,
       "wins": 3
     },
