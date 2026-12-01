@@ -1,14 +1,6 @@
 {
   "games": [
     {
-      "away_score": "38",
-      "away_team": "Carolina Panthers",
-      "home_score": "20",
-      "home_team": "Tampa Bay Buccaneers",
-      "status_description": "Final",
-      "status_detail": "Final"
-    },
-    {
       "away_score": "13",
       "away_team": "Green Bay Packers",
       "home_score": "26",
@@ -117,6 +109,14 @@
       "away_team": "Las Vegas Raiders",
       "home_score": "13",
       "home_team": "Cleveland Browns",
+      "status_description": "Final",
+      "status_detail": "Final"
+    },
+    {
+      "away_score": "38",
+      "away_team": "Carolina Panthers",
+      "home_score": "20",
+      "home_team": "Tampa Bay Buccaneers",
       "status_description": "Final",
       "status_detail": "Final"
     }
