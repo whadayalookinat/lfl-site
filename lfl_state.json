@@ -3,10 +3,10 @@
     {
       "away_score": "3",
       "away_team": "Miami Dolphins",
-      "home_score": "27",
+      "home_score": "33",
       "home_team": "Denver Broncos",
       "status_description": "In Progress",
-      "status_detail": "11:18 - 3rd"
+      "status_detail": "5:32 - 3rd"
     },
     {
       "away_score": "28",
@@ -14,15 +14,15 @@
       "home_score": "20",
       "home_team": "Arizona Cardinals",
       "status_description": "In Progress",
-      "status_detail": "8:50 - 3rd"
+      "status_detail": "5:10 - 3rd"
     },
     {
       "away_score": "0",
       "away_team": "Carolina Panthers",
       "home_score": "20",
       "home_team": "Minnesota Vikings",
-      "status_description": "Halftime",
-      "status_detail": "Halftime"
+      "status_description": "In Progress",
+      "status_detail": "14:20 - 3rd"
     },
     {
       "away_score": "20",
