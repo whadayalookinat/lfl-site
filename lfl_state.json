@@ -1,20 +1,20 @@
 {
   "games": [
     {
-      "away_score": "17",
+      "away_score": "20",
       "away_team": "Detroit Lions",
       "home_score": "9",
       "home_team": "Atlanta Falcons",
       "status_description": "In Progress",
-      "status_detail": "6:45 - 4th"
+      "status_detail": "3:40 - 4th"
     },
     {
       "away_score": "9",
       "away_team": "Jacksonville Jaguars",
-      "home_score": "17",
+      "home_score": "20",
       "home_team": "Chicago Bears",
       "status_description": "In Progress",
-      "status_detail": "8:34 - 4th"
+      "status_detail": "4:59 - 4th"
     },
     {
       "away_score": "10",
@@ -22,15 +22,15 @@
       "home_score": "24",
       "home_team": "Cleveland Browns",
       "status_description": "In Progress",
-      "status_detail": "11:16 - 4th"
+      "status_detail": "7:13 - 4th"
     },
     {
       "away_score": "20",
       "away_team": "Washington Commanders",
       "home_score": "27",
       "home_team": "Tennessee Titans",
-      "status_description": "In Progress",
-      "status_detail": "2:21 - 4th"
+      "status_description": "Final",
+      "status_detail": "Final"
     },
     {
       "away_score": "30",
@@ -38,15 +38,15 @@
       "home_score": "20",
       "home_team": "New Orleans Saints",
       "status_description": "In Progress",
-      "status_detail": "8:16 - 4th"
+      "status_detail": "4:04 - 4th"
     },
     {
-      "away_score": "26",
+      "away_score": "33",
       "away_team": "San Francisco 49ers",
       "home_score": "23",
       "home_team": "New York Giants",
       "status_description": "In Progress",
-      "status_detail": "7:22 - 4th"
+      "status_detail": "3:00 - 4th"
     },
     {
       "away_score": "12",
@@ -54,7 +54,7 @@
       "home_score": "20",
       "home_team": "Tampa Bay Buccaneers",
       "status_description": "In Progress",
-      "status_detail": "3:32 - 4th"
+      "status_detail": "1:15 - 4th"
     },
     {
       "away_score": "0",
@@ -189,8 +189,8 @@
       "wins": 6
     },
     {
-      "losses": 5,
-      "payoff": 4,
+      "losses": 6,
+      "payoff": 6,
       "player": "Mike",
       "team": "Washington Commanders",
       "ties": 1,
@@ -279,6 +279,14 @@
     {
       "losses": 10,
       "payoff": 14,
+      "player": "Christine",
+      "team": "Tennessee Titans",
+      "ties": 0,
+      "wins": 2
+    },
+    {
+      "losses": 10,
+      "payoff": 14,
       "player": "Tom",
       "team": "Los Angeles Chargers",
       "ties": 0,
@@ -289,14 +297,6 @@
       "payoff": 14,
       "player": "Chris",
       "team": "Miami Dolphins",
-      "ties": 0,
-      "wins": 1
-    },
-    {
-      "losses": 10,
-      "payoff": 14,
-      "player": "Christine",
-      "team": "Tennessee Titans",
       "ties": 0,
       "wins": 1
     }
