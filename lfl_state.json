@@ -1,12 +1,12 @@
 {
   "games": [
     {
-      "away_score": "7",
+      "away_score": "14",
       "away_team": "Detroit Lions",
       "home_score": "2",
       "home_team": "Atlanta Falcons",
       "status_description": "In Progress",
-      "status_detail": "3:39 - 3rd"
+      "status_detail": "15:00 - 4th"
     },
     {
       "away_score": "9",
@@ -14,15 +14,15 @@
       "home_score": "17",
       "home_team": "Chicago Bears",
       "status_description": "In Progress",
-      "status_detail": "7:58 - 3rd"
+      "status_detail": "3:03 - 3rd"
     },
     {
       "away_score": "10",
       "away_team": "Cincinnati Bengals",
-      "home_score": "21",
+      "home_score": "24",
       "home_team": "Cleveland Browns",
       "status_description": "In Progress",
-      "status_detail": "5:46 - 3rd"
+      "status_detail": "1:21 - 3rd"
     },
     {
       "away_score": "17",
@@ -30,15 +30,15 @@
       "home_score": "20",
       "home_team": "Tennessee Titans",
       "status_description": "In Progress",
-      "status_detail": "13:24 - 4th"
+      "status_detail": "9:49 - 4th"
     },
     {
-      "away_score": "20",
+      "away_score": "27",
       "away_team": "Green Bay Packers",
-      "home_score": "13",
+      "home_score": "20",
       "home_team": "New Orleans Saints",
       "status_description": "In Progress",
-      "status_detail": "1:52 - 3rd"
+      "status_detail": "12:59 - 4th"
     },
     {
       "away_score": "23",
@@ -46,7 +46,7 @@
       "home_score": "16",
       "home_team": "New York Giants",
       "status_description": "In Progress",
-      "status_detail": "3:51 - 3rd"
+      "status_detail": "15:00 - 4th"
     },
     {
       "away_score": "9",
@@ -54,7 +54,7 @@
       "home_score": "13",
       "home_team": "Tampa Bay Buccaneers",
       "status_description": "In Progress",
-      "status_detail": "14:44 - 4th"
+      "status_detail": "7:39 - 4th"
     },
     {
       "away_score": "0",
