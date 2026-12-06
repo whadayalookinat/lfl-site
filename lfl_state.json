@@ -1,6 +1,30 @@
 {
   "games": [
     {
+      "away_score": "10",
+      "away_team": "Cincinnati Bengals",
+      "home_score": "27",
+      "home_team": "Cleveland Browns",
+      "status_description": "Final",
+      "status_detail": "Final"
+    },
+    {
+      "away_score": "3",
+      "away_team": "Miami Dolphins",
+      "home_score": "3",
+      "home_team": "Denver Broncos",
+      "status_description": "In Progress",
+      "status_detail": "4:12 - 1st"
+    },
+    {
+      "away_score": "7",
+      "away_team": "Philadelphia Eagles",
+      "home_score": "7",
+      "home_team": "Arizona Cardinals",
+      "status_description": "In Progress",
+      "status_detail": "4:52 - 1st"
+    },
+    {
       "away_score": "20",
       "away_team": "Detroit Lions",
       "home_score": "12",
@@ -17,12 +41,12 @@
       "status_detail": "Final"
     },
     {
-      "away_score": "10",
-      "away_team": "Cincinnati Bengals",
+      "away_score": "20",
+      "away_team": "Washington Commanders",
       "home_score": "27",
-      "home_team": "Cleveland Browns",
-      "status_description": "In Progress",
-      "status_detail": "2:00 - 4th"
+      "home_team": "Tennessee Titans",
+      "status_description": "Final",
+      "status_detail": "Final"
     },
     {
       "away_score": "33",
@@ -41,14 +65,6 @@
       "status_detail": "Final"
     },
     {
-      "away_score": "20",
-      "away_team": "Washington Commanders",
-      "home_score": "27",
-      "home_team": "Tennessee Titans",
-      "status_description": "Final",
-      "status_detail": "Final"
-    },
-    {
       "away_score": "12",
       "away_team": "Los Angeles Chargers",
       "home_score": "20",
@@ -58,27 +74,11 @@
     },
     {
       "away_score": "0",
-      "away_team": "Miami Dolphins",
-      "home_score": "3",
-      "home_team": "Denver Broncos",
-      "status_description": "In Progress",
-      "status_detail": "9:40 - 1st"
-    },
-    {
-      "away_score": "0",
-      "away_team": "Philadelphia Eagles",
-      "home_score": "7",
-      "home_team": "Arizona Cardinals",
-      "status_description": "In Progress",
-      "status_detail": "8:05 - 1st"
-    },
-    {
-      "away_score": "0",
       "away_team": "Carolina Panthers",
       "home_score": "0",
       "home_team": "Minnesota Vikings",
-      "status_description": "Scheduled",
-      "status_detail": "12/6 - 4:25 PM EST"
+      "status_description": "In Progress",
+      "status_detail": "15:00 - 1st"
     },
     {
       "away_score": "0",
@@ -127,16 +127,16 @@
     {
       "losses": 3,
       "payoff": 0,
-      "player": "CB",
-      "team": "Cincinnati Bengals",
+      "player": "Rod",
+      "team": "Minnesota Vikings",
       "ties": 0,
       "wins": 8
     },
     {
-      "losses": 3,
-      "payoff": 0,
-      "player": "Rod",
-      "team": "Minnesota Vikings",
+      "losses": 4,
+      "payoff": 2,
+      "player": "CB",
+      "team": "Cincinnati Bengals",
       "ties": 0,
       "wins": 8
     },
@@ -167,6 +167,14 @@
     {
       "losses": 5,
       "payoff": 4,
+      "player": "Davey",
+      "team": "Cleveland Browns",
+      "ties": 0,
+      "wins": 7
+    },
+    {
+      "losses": 5,
+      "payoff": 4,
       "player": "Doug",
       "team": "Green Bay Packers",
       "ties": 0,
@@ -177,14 +185,6 @@
       "payoff": 4,
       "player": "Leslie",
       "team": "Carolina Panthers",
-      "ties": 0,
-      "wins": 6
-    },
-    {
-      "losses": 5,
-      "payoff": 4,
-      "player": "Davey",
-      "team": "Cleveland Browns",
       "ties": 0,
       "wins": 6
     },
