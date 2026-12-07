@@ -5,16 +5,16 @@
       "away_team": "Philadelphia Eagles",
       "home_score": "39",
       "home_team": "Arizona Cardinals",
-      "status_description": "In Progress",
-      "status_detail": "0:52 - 4th"
+      "status_description": "Final",
+      "status_detail": "Final"
     },
     {
-      "away_score": "11",
+      "away_score": "17",
       "away_team": "Carolina Panthers",
       "home_score": "30",
       "home_team": "Minnesota Vikings",
       "status_description": "In Progress",
-      "status_detail": "7:56 - 4th"
+      "status_detail": "4:58 - 4th"
     },
     {
       "away_score": "20",
@@ -213,14 +213,6 @@
       "wins": 5
     },
     {
-      "losses": 7,
-      "payoff": 8,
-      "player": "Rob",
-      "team": "Philadelphia Eagles",
-      "ties": 0,
-      "wins": 4
-    },
-    {
       "losses": 8,
       "payoff": 10,
       "player": "JohnB",
@@ -239,6 +231,14 @@
     {
       "losses": 8,
       "payoff": 10,
+      "player": "Rob",
+      "team": "Philadelphia Eagles",
+      "ties": 0,
+      "wins": 4
+    },
+    {
+      "losses": 8,
+      "payoff": 10,
       "player": "Angel",
       "team": "Tampa Bay Buccaneers",
       "ties": 0,
@@ -250,7 +250,7 @@
       "player": "Joselyn",
       "team": "Arizona Cardinals",
       "ties": 0,
-      "wins": 3
+      "wins": 4
     },
     {
       "losses": 9,
