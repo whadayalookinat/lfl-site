@@ -1,20 +1,12 @@
 {
   "games": [
     {
-      "away_score": "10",
-      "away_team": "Miami Dolphins",
-      "home_score": "41",
-      "home_team": "Denver Broncos",
-      "status_description": "In Progress",
-      "status_detail": "1:06 - 4th"
-    },
-    {
       "away_score": "38",
       "away_team": "Philadelphia Eagles",
-      "home_score": "36",
+      "home_score": "39",
       "home_team": "Arizona Cardinals",
       "status_description": "In Progress",
-      "status_detail": "2:00 - 4th"
+      "status_detail": "0:52 - 4th"
     },
     {
       "away_score": "11",
@@ -22,7 +14,7 @@
       "home_score": "30",
       "home_team": "Minnesota Vikings",
       "status_description": "In Progress",
-      "status_detail": "9:14 - 4th"
+      "status_detail": "7:56 - 4th"
     },
     {
       "away_score": "20",
@@ -77,6 +69,14 @@
       "away_team": "Los Angeles Chargers",
       "home_score": "20",
       "home_team": "Tampa Bay Buccaneers",
+      "status_description": "Final",
+      "status_detail": "Final"
+    },
+    {
+      "away_score": "10",
+      "away_team": "Miami Dolphins",
+      "home_score": "41",
+      "home_team": "Denver Broncos",
       "status_description": "Final",
       "status_detail": "Final"
     },
@@ -285,18 +285,18 @@
       "wins": 2
     },
     {
-      "losses": 10,
-      "payoff": 14,
-      "player": "Chris",
-      "team": "Miami Dolphins",
+      "losses": 11,
+      "payoff": 16,
+      "player": "Tom",
+      "team": "Los Angeles Chargers",
       "ties": 0,
       "wins": 1
     },
     {
       "losses": 11,
       "payoff": 16,
-      "player": "Tom",
-      "team": "Los Angeles Chargers",
+      "player": "Chris",
+      "team": "Miami Dolphins",
       "ties": 0,
       "wins": 1
     }
