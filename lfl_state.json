@@ -1,14 +1,6 @@
 {
   "games": [
     {
-      "away_score": "10",
-      "away_team": "Houston Texans",
-      "home_score": "13",
-      "home_team": "Pittsburgh Steelers",
-      "status_description": "Final",
-      "status_detail": "Final"
-    },
-    {
       "away_score": "20",
       "away_team": "Detroit Lions",
       "home_score": "12",
@@ -85,6 +77,14 @@
       "away_team": "Carolina Panthers",
       "home_score": "30",
       "home_team": "Minnesota Vikings",
+      "status_description": "Final",
+      "status_detail": "Final"
+    },
+    {
+      "away_score": "10",
+      "away_team": "Houston Texans",
+      "home_score": "13",
+      "home_team": "Pittsburgh Steelers",
       "status_description": "Final",
       "status_detail": "Final"
     },
