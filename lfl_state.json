@@ -1,6 +1,22 @@
 {
   "games": [
     {
+      "away_score": "0",
+      "away_team": "Dallas Cowboys",
+      "home_score": "0",
+      "home_team": "Seattle Seahawks",
+      "status_description": "Scheduled",
+      "status_detail": "12/7 - 8:15 PM EST"
+    },
+    {
+      "away_score": "17",
+      "away_team": "Kansas City Chiefs",
+      "home_score": "10",
+      "home_team": "Los Angeles Rams",
+      "status_description": "Final",
+      "status_detail": "Final"
+    },
+    {
       "away_score": "20",
       "away_team": "Detroit Lions",
       "home_score": "12",
@@ -87,22 +103,6 @@
       "home_team": "Pittsburgh Steelers",
       "status_description": "Final",
       "status_detail": "Final"
-    },
-    {
-      "away_score": "17",
-      "away_team": "Kansas City Chiefs",
-      "home_score": "10",
-      "home_team": "Los Angeles Rams",
-      "status_description": "Final",
-      "status_detail": "Final"
-    },
-    {
-      "away_score": "0",
-      "away_team": "Dallas Cowboys",
-      "home_score": "0",
-      "home_team": "Seattle Seahawks",
-      "status_description": "Scheduled",
-      "status_detail": "12/7 - 8:15 PM EST"
     }
   ],
   "season_type": "regular",
