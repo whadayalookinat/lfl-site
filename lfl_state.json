@@ -5,8 +5,8 @@
       "away_team": "Dallas Cowboys",
       "home_score": "36",
       "home_team": "Seattle Seahawks",
-      "status_description": "In Progress",
-      "status_detail": "2:00 - 4th"
+      "status_description": "Final",
+      "status_detail": "Final"
     },
     {
       "away_score": "17",
@@ -199,16 +199,16 @@
     {
       "losses": 7,
       "payoff": 8,
-      "player": "Michelle",
-      "team": "Dallas Cowboys",
+      "player": "Corey",
+      "team": "Las Vegas Raiders",
       "ties": 0,
       "wins": 5
     },
     {
-      "losses": 7,
-      "payoff": 8,
-      "player": "Corey",
-      "team": "Las Vegas Raiders",
+      "losses": 8,
+      "payoff": 10,
+      "player": "Michelle",
+      "team": "Dallas Cowboys",
       "ties": 0,
       "wins": 5
     },
