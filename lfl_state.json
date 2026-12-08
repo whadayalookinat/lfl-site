@@ -1,14 +1,6 @@
 {
   "games": [
     {
-      "away_score": "10",
-      "away_team": "Dallas Cowboys",
-      "home_score": "36",
-      "home_team": "Seattle Seahawks",
-      "status_description": "Final",
-      "status_detail": "Final"
-    },
-    {
       "away_score": "17",
       "away_team": "Kansas City Chiefs",
       "home_score": "10",
@@ -101,6 +93,14 @@
       "away_team": "Houston Texans",
       "home_score": "13",
       "home_team": "Pittsburgh Steelers",
+      "status_description": "Final",
+      "status_detail": "Final"
+    },
+    {
+      "away_score": "10",
+      "away_team": "Dallas Cowboys",
+      "home_score": "36",
+      "home_team": "Seattle Seahawks",
       "status_description": "Final",
       "status_detail": "Final"
     }
