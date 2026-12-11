@@ -5,8 +5,8 @@
       "away_team": "Minnesota Vikings",
       "home_score": "9",
       "home_team": "New England Patriots",
-      "status_description": "In Progress",
-      "status_detail": "1:10 - 4th"
+      "status_description": "Final",
+      "status_detail": "Final"
     },
     {
       "away_score": "0",
@@ -119,6 +119,14 @@
     {
       "losses": 3,
       "payoff": 0,
+      "player": "Rod",
+      "team": "Minnesota Vikings",
+      "ties": 0,
+      "wins": 10
+    },
+    {
+      "losses": 3,
+      "payoff": 0,
       "player": "Christy",
       "team": "Detroit Lions",
       "ties": 0,
@@ -129,14 +137,6 @@
       "payoff": 0,
       "player": "Dave & Michelle",
       "team": "Kansas City Chiefs",
-      "ties": 0,
-      "wins": 9
-    },
-    {
-      "losses": 3,
-      "payoff": 0,
-      "player": "Rod",
-      "team": "Minnesota Vikings",
       "ties": 0,
       "wins": 9
     },
