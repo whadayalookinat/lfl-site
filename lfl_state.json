@@ -1,20 +1,20 @@
 {
   "games": [
     {
-      "away_score": "14",
+      "away_score": "21",
       "away_team": "Los Angeles Chargers",
       "home_score": "6",
       "home_team": "Las Vegas Raiders",
       "status_description": "In Progress",
-      "status_detail": "9:48 - 2nd"
+      "status_detail": "8:19 - 2nd"
     },
     {
       "away_score": "7",
       "away_team": "New York Giants",
-      "home_score": "7",
+      "home_score": "10",
       "home_team": "Seattle Seahawks",
-      "status_description": "End of Period",
-      "status_detail": "End of 1st"
+      "status_description": "In Progress",
+      "status_detail": "12:55 - 2nd"
     },
     {
       "away_score": "20",
