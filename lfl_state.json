@@ -9,12 +9,12 @@
       "status_detail": "Final"
     },
     {
-      "away_score": "21",
+      "away_score": "24",
       "away_team": "Denver Broncos",
       "home_score": "22",
       "home_team": "New York Jets",
-      "status_description": "In Progress",
-      "status_detail": "0:37 - 4th"
+      "status_description": "Final",
+      "status_detail": "Final"
     },
     {
       "away_score": "35",
@@ -25,20 +25,20 @@
       "status_detail": "Final"
     },
     {
-      "away_score": "27",
+      "away_score": "33",
       "away_team": "Tampa Bay Buccaneers",
       "home_score": "32",
       "home_team": "Baltimore Ravens",
-      "status_description": "In Progress",
-      "status_detail": "0:37 - 4th"
+      "status_description": "Final",
+      "status_detail": "Final"
     },
     {
       "away_score": "7",
       "away_team": "Los Angeles Chargers",
-      "home_score": "0",
+      "home_score": "3",
       "home_team": "Las Vegas Raiders",
       "status_description": "In Progress",
-      "status_detail": "8:45 - 1st"
+      "status_detail": "3:30 - 1st"
     },
     {
       "away_score": "20",
@@ -85,8 +85,8 @@
       "away_team": "New York Giants",
       "home_score": "0",
       "home_team": "Seattle Seahawks",
-      "status_description": "Scheduled",
-      "status_detail": "12/13 - 4:25 PM EST"
+      "status_description": "In Progress",
+      "status_detail": "15:00 - 1st"
     },
     {
       "away_score": "0",
@@ -223,26 +223,10 @@
     {
       "losses": 8,
       "payoff": 10,
-      "player": "JohnB",
-      "team": "Baltimore Ravens",
-      "ties": 0,
-      "wins": 4
-    },
-    {
-      "losses": 8,
-      "payoff": 10,
-      "player": "Ryan",
-      "team": "New York Jets",
-      "ties": 0,
-      "wins": 4
-    },
-    {
-      "losses": 8,
-      "payoff": 10,
       "player": "Angel",
       "team": "Tampa Bay Buccaneers",
       "ties": 0,
-      "wins": 4
+      "wins": 5
     },
     {
       "losses": 9,
@@ -255,8 +239,24 @@
     {
       "losses": 9,
       "payoff": 12,
+      "player": "JohnB",
+      "team": "Baltimore Ravens",
+      "ties": 0,
+      "wins": 4
+    },
+    {
+      "losses": 9,
+      "payoff": 12,
       "player": "Marina & Matt",
       "team": "Indianapolis Colts",
+      "ties": 0,
+      "wins": 4
+    },
+    {
+      "losses": 9,
+      "payoff": 12,
+      "player": "Ryan",
+      "team": "New York Jets",
       "ties": 0,
       "wins": 4
     },
