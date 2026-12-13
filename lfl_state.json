@@ -1,12 +1,52 @@
 {
   "games": [
     {
+      "away_score": "29",
+      "away_team": "Chicago Bears",
+      "home_score": "23",
+      "home_team": "Miami Dolphins",
+      "status_description": "Final",
+      "status_detail": "Final"
+    },
+    {
+      "away_score": "21",
+      "away_team": "Denver Broncos",
+      "home_score": "22",
+      "home_team": "New York Jets",
+      "status_description": "In Progress",
+      "status_detail": "0:37 - 4th"
+    },
+    {
+      "away_score": "35",
+      "away_team": "New Orleans Saints",
+      "home_score": "52",
+      "home_team": "Carolina Panthers",
+      "status_description": "Final",
+      "status_detail": "Final"
+    },
+    {
+      "away_score": "27",
+      "away_team": "Tampa Bay Buccaneers",
+      "home_score": "32",
+      "home_team": "Baltimore Ravens",
+      "status_description": "In Progress",
+      "status_detail": "0:37 - 4th"
+    },
+    {
+      "away_score": "7",
+      "away_team": "Los Angeles Chargers",
+      "home_score": "0",
+      "home_team": "Las Vegas Raiders",
+      "status_description": "In Progress",
+      "status_detail": "8:45 - 1st"
+    },
+    {
       "away_score": "20",
       "away_team": "Kansas City Chiefs",
-      "home_score": "23",
+      "home_score": "30",
       "home_team": "Cincinnati Bengals",
-      "status_description": "In Progress",
-      "status_detail": "0:20 - 4th"
+      "status_description": "Final",
+      "status_detail": "Final"
     },
     {
       "away_score": "13",
@@ -25,46 +65,6 @@
       "status_detail": "Final"
     },
     {
-      "away_score": "29",
-      "away_team": "Chicago Bears",
-      "home_score": "20",
-      "home_team": "Miami Dolphins",
-      "status_description": "In Progress",
-      "status_detail": "1:52 - 4th"
-    },
-    {
-      "away_score": "21",
-      "away_team": "Denver Broncos",
-      "home_score": "15",
-      "home_team": "New York Jets",
-      "status_description": "In Progress",
-      "status_detail": "1:55 - 4th"
-    },
-    {
-      "away_score": "19",
-      "away_team": "Houston Texans",
-      "home_score": "19",
-      "home_team": "Washington Commanders",
-      "status_description": "In Progress",
-      "status_detail": "4:38 - OT"
-    },
-    {
-      "away_score": "35",
-      "away_team": "New Orleans Saints",
-      "home_score": "52",
-      "home_team": "Carolina Panthers",
-      "status_description": "In Progress",
-      "status_detail": "2:15 - 4th"
-    },
-    {
-      "away_score": "27",
-      "away_team": "Tampa Bay Buccaneers",
-      "home_score": "32",
-      "home_team": "Baltimore Ravens",
-      "status_description": "In Progress",
-      "status_detail": "3:33 - 4th"
-    },
-    {
       "away_score": "27",
       "away_team": "Indianapolis Colts",
       "home_score": "0",
@@ -73,12 +73,12 @@
       "status_detail": "Final"
     },
     {
-      "away_score": "0",
-      "away_team": "Los Angeles Chargers",
-      "home_score": "0",
-      "home_team": "Las Vegas Raiders",
-      "status_description": "In Progress",
-      "status_detail": "15:00 - 1st"
+      "away_score": "19",
+      "away_team": "Houston Texans",
+      "home_score": "22",
+      "home_team": "Washington Commanders",
+      "status_description": "Final",
+      "status_detail": "Final/OT"
     },
     {
       "away_score": "0",
@@ -133,20 +133,20 @@
       "wins": 10
     },
     {
-      "losses": 3,
-      "payoff": 0,
-      "player": "Dave & Michelle",
-      "team": "Kansas City Chiefs",
+      "losses": 4,
+      "payoff": 2,
+      "player": "CB",
+      "team": "Cincinnati Bengals",
       "ties": 0,
       "wins": 9
     },
     {
       "losses": 4,
       "payoff": 2,
-      "player": "CB",
-      "team": "Cincinnati Bengals",
+      "player": "Dave & Michelle",
+      "team": "Kansas City Chiefs",
       "ties": 0,
-      "wins": 8
+      "wins": 9
     },
     {
       "losses": 4,
@@ -194,7 +194,7 @@
       "player": "Leslie",
       "team": "Carolina Panthers",
       "ties": 0,
-      "wins": 6
+      "wins": 7
     },
     {
       "losses": 6,
@@ -202,7 +202,7 @@
       "player": "Mike",
       "team": "Washington Commanders",
       "ties": 1,
-      "wins": 5
+      "wins": 6
     },
     {
       "losses": 7,
@@ -269,18 +269,18 @@
       "wins": 4
     },
     {
-      "losses": 9,
-      "payoff": 12,
-      "player": "Melissa & Scott",
-      "team": "New Orleans Saints",
+      "losses": 10,
+      "payoff": 14,
+      "player": "Gene",
+      "team": "Atlanta Falcons",
       "ties": 0,
       "wins": 3
     },
     {
       "losses": 10,
       "payoff": 14,
-      "player": "Gene",
-      "team": "Atlanta Falcons",
+      "player": "Melissa & Scott",
+      "team": "New Orleans Saints",
       "ties": 0,
       "wins": 3
     },
@@ -301,8 +301,8 @@
       "wins": 1
     },
     {
-      "losses": 11,
-      "payoff": 16,
+      "losses": 12,
+      "payoff": 18,
       "player": "Chris",
       "team": "Miami Dolphins",
       "ties": 0,
