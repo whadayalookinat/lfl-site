@@ -1,12 +1,12 @@
 {
   "games": [
     {
-      "away_score": "13",
+      "away_score": "20",
       "away_team": "Kansas City Chiefs",
       "home_score": "20",
       "home_team": "Cincinnati Bengals",
       "status_description": "In Progress",
-      "status_detail": "2:22 - 3rd"
+      "status_detail": "0:14 - 3rd"
     },
     {
       "away_score": "6",
@@ -14,23 +14,23 @@
       "home_score": "24",
       "home_team": "Cleveland Browns",
       "status_description": "In Progress",
-      "status_detail": "0:38 - 3rd"
+      "status_detail": "13:32 - 4th"
     },
     {
       "away_score": "10",
       "away_team": "Tennessee Titans",
-      "home_score": "24",
+      "home_score": "31",
       "home_team": "Detroit Lions",
       "status_description": "In Progress",
-      "status_detail": "8:00 - 3rd"
+      "status_detail": "4:17 - 3rd"
     },
     {
       "away_score": "26",
       "away_team": "Chicago Bears",
-      "home_score": "19",
+      "home_score": "20",
       "home_team": "Miami Dolphins",
       "status_description": "In Progress",
-      "status_detail": "8:46 - 3rd"
+      "status_detail": "6:50 - 3rd"
     },
     {
       "away_score": "10",
@@ -38,7 +38,7 @@
       "home_score": "12",
       "home_team": "New York Jets",
       "status_description": "In Progress",
-      "status_detail": "8:11 - 3rd"
+      "status_detail": "4:20 - 3rd"
     },
     {
       "away_score": "24",
@@ -46,7 +46,7 @@
       "home_score": "0",
       "home_team": "Philadelphia Eagles",
       "status_description": "In Progress",
-      "status_detail": "3:54 - 3rd"
+      "status_detail": "14:31 - 4th"
     },
     {
       "away_score": "16",
@@ -54,23 +54,23 @@
       "home_score": "13",
       "home_team": "Washington Commanders",
       "status_description": "In Progress",
-      "status_detail": "13:25 - 4th"
+      "status_detail": "10:47 - 4th"
     },
     {
       "away_score": "21",
       "away_team": "New Orleans Saints",
-      "home_score": "35",
+      "home_score": "42",
       "home_team": "Carolina Panthers",
       "status_description": "In Progress",
-      "status_detail": "8:46 - 3rd"
+      "status_detail": "4:36 - 3rd"
     },
     {
-      "away_score": "14",
+      "away_score": "21",
       "away_team": "Tampa Bay Buccaneers",
       "home_score": "16",
       "home_team": "Baltimore Ravens",
       "status_description": "In Progress",
-      "status_detail": "3:12 - 3rd"
+      "status_detail": "1:46 - 3rd"
     },
     {
       "away_score": "0",
