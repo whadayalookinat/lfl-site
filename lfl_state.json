@@ -1,6 +1,14 @@
 {
   "games": [
     {
+      "away_score": "0",
+      "away_team": "Buffalo Bills",
+      "home_score": "3",
+      "home_team": "Green Bay Packers",
+      "status_description": "In Progress",
+      "status_detail": "11:57 - 1st"
+    },
+    {
       "away_score": "20",
       "away_team": "Kansas City Chiefs",
       "home_score": "30",
@@ -87,14 +95,6 @@
       "home_team": "Seattle Seahawks",
       "status_description": "Final",
       "status_detail": "Final"
-    },
-    {
-      "away_score": "0",
-      "away_team": "Buffalo Bills",
-      "home_score": "0",
-      "home_team": "Green Bay Packers",
-      "status_description": "In Progress",
-      "status_detail": "14:49 - 1st"
     },
     {
       "away_score": "10",
