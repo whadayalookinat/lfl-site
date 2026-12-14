@@ -1,14 +1,6 @@
 {
   "games": [
     {
-      "away_score": "10",
-      "away_team": "New York Giants",
-      "home_score": "38",
-      "home_team": "Seattle Seahawks",
-      "status_description": "Final",
-      "status_detail": "Final"
-    },
-    {
       "away_score": "20",
       "away_team": "Kansas City Chiefs",
       "home_score": "30",
@@ -85,6 +77,14 @@
       "away_team": "Los Angeles Chargers",
       "home_score": "18",
       "home_team": "Las Vegas Raiders",
+      "status_description": "Final",
+      "status_detail": "Final"
+    },
+    {
+      "away_score": "10",
+      "away_team": "New York Giants",
+      "home_score": "38",
+      "home_team": "Seattle Seahawks",
       "status_description": "Final",
       "status_detail": "Final"
     },
