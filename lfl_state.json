@@ -1,14 +1,6 @@
 {
   "games": [
     {
-      "away_score": "40",
-      "away_team": "Buffalo Bills",
-      "home_score": "37",
-      "home_team": "Green Bay Packers",
-      "status_description": "In Progress",
-      "status_detail": "0:21 - 4th"
-    },
-    {
       "away_score": "20",
       "away_team": "Kansas City Chiefs",
       "home_score": "30",
@@ -97,6 +89,14 @@
       "status_detail": "Final"
     },
     {
+      "away_score": "40",
+      "away_team": "Buffalo Bills",
+      "home_score": "37",
+      "home_team": "Green Bay Packers",
+      "status_description": "Final",
+      "status_detail": "Final"
+    },
+    {
       "away_score": "10",
       "away_team": "Minnesota Vikings",
       "home_score": "9",
@@ -175,14 +175,6 @@
     {
       "losses": 5,
       "payoff": 4,
-      "player": "Doug",
-      "team": "Green Bay Packers",
-      "ties": 0,
-      "wins": 7
-    },
-    {
-      "losses": 5,
-      "payoff": 4,
       "player": "Danny & Joyce",
       "team": "New York Giants",
       "ties": 1,
@@ -193,6 +185,14 @@
       "payoff": 6,
       "player": "Leslie",
       "team": "Carolina Panthers",
+      "ties": 0,
+      "wins": 7
+    },
+    {
+      "losses": 6,
+      "payoff": 6,
+      "player": "Doug",
+      "team": "Green Bay Packers",
       "ties": 0,
       "wins": 7
     },
