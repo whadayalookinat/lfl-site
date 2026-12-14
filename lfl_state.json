@@ -1,20 +1,12 @@
 {
   "games": [
     {
-      "away_score": "41",
-      "away_team": "Los Angeles Chargers",
-      "home_score": "18",
-      "home_team": "Las Vegas Raiders",
-      "status_description": "In Progress",
-      "status_detail": "2:00 - 4th"
-    },
-    {
       "away_score": "10",
       "away_team": "New York Giants",
       "home_score": "38",
       "home_team": "Seattle Seahawks",
       "status_description": "In Progress",
-      "status_detail": "10:28 - 4th"
+      "status_detail": "6:47 - 4th"
     },
     {
       "away_score": "20",
@@ -85,6 +77,14 @@
       "away_team": "Tampa Bay Buccaneers",
       "home_score": "32",
       "home_team": "Baltimore Ravens",
+      "status_description": "Final",
+      "status_detail": "Final"
+    },
+    {
+      "away_score": "41",
+      "away_team": "Los Angeles Chargers",
+      "home_score": "18",
+      "home_team": "Las Vegas Raiders",
       "status_description": "Final",
       "status_detail": "Final"
     },
@@ -205,18 +205,18 @@
       "wins": 6
     },
     {
-      "losses": 7,
-      "payoff": 8,
-      "player": "Corey",
-      "team": "Las Vegas Raiders",
+      "losses": 8,
+      "payoff": 10,
+      "player": "Michelle",
+      "team": "Dallas Cowboys",
       "ties": 0,
       "wins": 5
     },
     {
       "losses": 8,
       "payoff": 10,
-      "player": "Michelle",
-      "team": "Dallas Cowboys",
+      "player": "Corey",
+      "team": "Las Vegas Raiders",
       "ties": 0,
       "wins": 5
     },
@@ -287,18 +287,18 @@
     {
       "losses": 11,
       "payoff": 16,
-      "player": "Christine",
-      "team": "Tennessee Titans",
+      "player": "Tom",
+      "team": "Los Angeles Chargers",
       "ties": 0,
       "wins": 2
     },
     {
       "losses": 11,
       "payoff": 16,
-      "player": "Tom",
-      "team": "Los Angeles Chargers",
+      "player": "Christine",
+      "team": "Tennessee Titans",
       "ties": 0,
-      "wins": 1
+      "wins": 2
     },
     {
       "losses": 12,
