@@ -1,6 +1,22 @@
 {
   "games": [
     {
+      "away_score": "0",
+      "away_team": "Pittsburgh Steelers",
+      "home_score": "0",
+      "home_team": "Jacksonville Jaguars",
+      "status_description": "Scheduled",
+      "status_detail": "12/14 - 8:15 PM EST"
+    },
+    {
+      "away_score": "10",
+      "away_team": "Minnesota Vikings",
+      "home_score": "9",
+      "home_team": "New England Patriots",
+      "status_description": "Final",
+      "status_detail": "Final"
+    },
+    {
       "away_score": "20",
       "away_team": "Kansas City Chiefs",
       "home_score": "30",
@@ -95,22 +111,6 @@
       "home_team": "Green Bay Packers",
       "status_description": "Final",
       "status_detail": "Final"
-    },
-    {
-      "away_score": "10",
-      "away_team": "Minnesota Vikings",
-      "home_score": "9",
-      "home_team": "New England Patriots",
-      "status_description": "Final",
-      "status_detail": "Final"
-    },
-    {
-      "away_score": "0",
-      "away_team": "Pittsburgh Steelers",
-      "home_score": "0",
-      "home_team": "Jacksonville Jaguars",
-      "status_description": "Scheduled",
-      "status_detail": "12/14 - 8:15 PM EST"
     }
   ],
   "season_type": "regular",
