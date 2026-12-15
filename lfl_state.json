@@ -5,8 +5,8 @@
       "away_team": "Pittsburgh Steelers",
       "home_score": "27",
       "home_team": "Jacksonville Jaguars",
-      "status_description": "In Progress",
-      "status_detail": "0:33 - 4th"
+      "status_description": "Final",
+      "status_detail": "Final"
     },
     {
       "away_score": "10",
@@ -143,32 +143,32 @@
     {
       "losses": 4,
       "payoff": 2,
-      "player": "Dave & Michelle",
-      "team": "Kansas City Chiefs",
+      "player": "Ray & Susan",
+      "team": "Jacksonville Jaguars",
       "ties": 0,
       "wins": 9
     },
     {
       "losses": 4,
       "payoff": 2,
-      "player": "Ray & Susan",
-      "team": "Jacksonville Jaguars",
+      "player": "Dave & Michelle",
+      "team": "Kansas City Chiefs",
       "ties": 0,
-      "wins": 8
-    },
-    {
-      "losses": 4,
-      "payoff": 2,
-      "player": "Tracy",
-      "team": "Pittsburgh Steelers",
-      "ties": 0,
-      "wins": 8
+      "wins": 9
     },
     {
       "losses": 5,
       "payoff": 4,
       "player": "Davey",
       "team": "Cleveland Browns",
+      "ties": 0,
+      "wins": 8
+    },
+    {
+      "losses": 5,
+      "payoff": 4,
+      "player": "Tracy",
+      "team": "Pittsburgh Steelers",
       "ties": 0,
       "wins": 8
     },
