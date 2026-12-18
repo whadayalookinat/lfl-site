@@ -265,6 +265,31 @@ th abbr { text-decoration: none; }
   opacity: 1;
 }
 
+/* Playful commissioner redaction: visual-only, never edit roster data. */
+.lfl-name-redaction {
+  position: relative;
+  display: inline-block;
+  min-width: 4.1em;
+  color: transparent !important;
+  -webkit-text-fill-color: transparent;
+  white-space: nowrap;
+  user-select: none;
+  vertical-align: baseline;
+}
+.lfl-name-redaction::after {
+  content: "";
+  position: absolute;
+  z-index: 1;
+  left: -2px;
+  right: -5px;
+  top: 48%;
+  height: .92em;
+  background: #0b0b0b;
+  transform: translateY(-50%) rotate(-2deg);
+  border-radius: 2px 0 2px 1px;
+  box-shadow: -2px 2px 0 #292929, 1px -1px 0 #111;
+  pointer-events: none;
+}
 </style>
 </head>
 <body>
@@ -946,6 +971,31 @@ th abbr { text-decoration: none; }
   $('return-current').onclick = () => { select(currentWeek); input.focus(); };
   show(current);
   $('season-progress').hidden = false;
+})();
+</script>
+<script>
+(() => {
+  'use strict';
+  const selector = [
+    '#standings-rows .desktop-player',
+    '#standings-rows .mobile-player',
+    '.current-detail .matchup-row small',
+    '.bye-list li strong'
+  ].join(', ');
+  function redactTom() {
+    document.querySelectorAll(selector).forEach(element => {
+      if (element.textContent.trim() !== 'Tom' || element.querySelector('.lfl-name-redaction')) return;
+      const blackBar = document.createElement('span');
+      blackBar.className = 'lfl-name-redaction';
+      blackBar.textContent = element.textContent.trim();
+      blackBar.setAttribute('aria-label', 'Name redacted due to elimination');
+      blackBar.title = 'Identity withheld due to poor performance';
+      element.replaceChildren(blackBar);
+    });
+  }
+  const rows = document.getElementById('standings-rows');
+  if (rows) new MutationObserver(redactTom).observe(rows, {childList: true, subtree: true});
+  redactTom();
 })();
 </script>
 </body>
