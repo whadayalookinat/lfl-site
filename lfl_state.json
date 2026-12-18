@@ -3,10 +3,10 @@
     {
       "away_score": "31",
       "away_team": "San Francisco 49ers",
-      "home_score": "15",
+      "home_score": "21",
       "home_team": "Los Angeles Chargers",
-      "status_description": "In Progress",
-      "status_detail": "1:48 - 4th"
+      "status_description": "Final",
+      "status_detail": "Final"
     },
     {
       "away_score": "0",
@@ -295,16 +295,16 @@
     {
       "losses": 11,
       "payoff": 16,
-      "player": "Tom",
-      "team": "Los Angeles Chargers",
+      "player": "Christine",
+      "team": "Tennessee Titans",
       "ties": 0,
       "wins": 2
     },
     {
-      "losses": 11,
-      "payoff": 16,
-      "player": "Christine",
-      "team": "Tennessee Titans",
+      "losses": 12,
+      "payoff": 18,
+      "player": "Tom",
+      "team": "Los Angeles Chargers",
       "ties": 0,
       "wins": 2
     },
