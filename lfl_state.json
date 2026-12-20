@@ -1,36 +1,28 @@
 {
   "games": [
     {
-      "away_score": "7",
-      "away_team": "Miami Dolphins",
-      "home_score": "28",
-      "home_team": "Green Bay Packers",
-      "status_description": "In Progress",
-      "status_detail": "2:00 - 4th"
-    },
-    {
       "away_score": "14",
       "away_team": "Indianapolis Colts",
       "home_score": "20",
       "home_team": "Tennessee Titans",
       "status_description": "In Progress",
-      "status_detail": "7:34 - 4th"
+      "status_detail": "2:29 - 4th"
     },
     {
-      "away_score": "10",
+      "away_score": "13",
       "away_team": "Cleveland Browns",
       "home_score": "21",
       "home_team": "New York Giants",
       "status_description": "In Progress",
-      "status_detail": "2:40 - 4th"
+      "status_detail": "1:27 - 4th"
     },
     {
       "away_score": "10",
       "away_team": "Baltimore Ravens",
-      "home_score": "10",
+      "home_score": "13",
       "home_team": "Pittsburgh Steelers",
       "status_description": "In Progress",
-      "status_detail": "5:53 - 4th"
+      "status_detail": "1:52 - 4th"
     },
     {
       "away_score": "25",
@@ -38,23 +30,23 @@
       "home_score": "20",
       "home_team": "Tampa Bay Buccaneers",
       "status_description": "In Progress",
-      "status_detail": "11:20 - 4th"
+      "status_detail": "6:37 - 4th"
     },
     {
-      "away_score": "14",
+      "away_score": "22",
       "away_team": "Atlanta Falcons",
       "home_score": "21",
       "home_team": "Washington Commanders",
       "status_description": "In Progress",
-      "status_detail": "2:10 - 4th"
+      "status_detail": "0:25 - 4th"
     },
     {
-      "away_score": "19",
+      "away_score": "20",
       "away_team": "Cincinnati Bengals",
       "home_score": "45",
       "home_team": "Carolina Panthers",
       "status_description": "In Progress",
-      "status_detail": "7:59 - 4th"
+      "status_detail": "5:50 - 4th"
     },
     {
       "away_score": "16",
@@ -62,7 +54,15 @@
       "home_score": "10",
       "home_team": "Houston Texans",
       "status_description": "In Progress",
-      "status_detail": "11:20 - 4th"
+      "status_detail": "5:46 - 4th"
+    },
+    {
+      "away_score": "7",
+      "away_team": "Miami Dolphins",
+      "home_score": "28",
+      "home_team": "Green Bay Packers",
+      "status_description": "Final",
+      "status_detail": "Final"
     },
     {
       "away_score": "0",
@@ -191,16 +191,16 @@
     {
       "losses": 6,
       "payoff": 6,
-      "player": "Leslie",
-      "team": "Carolina Panthers",
+      "player": "Doug",
+      "team": "Green Bay Packers",
       "ties": 0,
-      "wins": 7
+      "wins": 8
     },
     {
       "losses": 6,
       "payoff": 6,
-      "player": "Doug",
-      "team": "Green Bay Packers",
+      "player": "Leslie",
+      "team": "Carolina Panthers",
       "ties": 0,
       "wins": 7
     },
@@ -309,8 +309,8 @@
       "wins": 2
     },
     {
-      "losses": 12,
-      "payoff": 18,
+      "losses": 13,
+      "payoff": 20,
       "player": "Chris",
       "team": "Miami Dolphins",
       "ties": 0,
