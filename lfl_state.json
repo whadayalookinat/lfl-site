@@ -6,23 +6,23 @@
       "home_score": "0",
       "home_team": "Arizona Cardinals",
       "status_description": "In Progress",
-      "status_detail": "14:18 - 3rd"
+      "status_detail": "12:40 - 3rd"
     },
     {
       "away_score": "17",
       "away_team": "Denver Broncos",
-      "home_score": "13",
+      "home_score": "20",
       "home_team": "Las Vegas Raiders",
-      "status_description": "In Progress",
-      "status_detail": "0:34 - 2nd"
+      "status_description": "Halftime",
+      "status_detail": "Halftime"
     },
     {
       "away_score": "13",
       "away_team": "Dallas Cowboys",
       "home_score": "7",
       "home_team": "Los Angeles Rams",
-      "status_description": "Halftime",
-      "status_detail": "Halftime"
+      "status_description": "In Progress",
+      "status_detail": "14:17 - 3rd"
     },
     {
       "away_score": "7",
