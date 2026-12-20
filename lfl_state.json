@@ -1,12 +1,12 @@
 {
   "games": [
     {
-      "away_score": "27",
+      "away_score": "35",
       "away_team": "New York Jets",
       "home_score": "7",
       "home_team": "Arizona Cardinals",
       "status_description": "In Progress",
-      "status_detail": "1:08 - 3rd"
+      "status_detail": "12:51 - 4th"
     },
     {
       "away_score": "24",
@@ -14,15 +14,15 @@
       "home_score": "27",
       "home_team": "Las Vegas Raiders",
       "status_description": "In Progress",
-      "status_detail": "8:33 - 3rd"
+      "status_detail": "3:25 - 3rd"
     },
     {
       "away_score": "13",
       "away_team": "Dallas Cowboys",
-      "home_score": "16",
+      "home_score": "23",
       "home_team": "Los Angeles Rams",
       "status_description": "In Progress",
-      "status_detail": "3:39 - 3rd"
+      "status_detail": "0:32 - 3rd"
     },
     {
       "away_score": "7",
