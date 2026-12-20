@@ -6,23 +6,15 @@
       "home_score": "20",
       "home_team": "Tennessee Titans",
       "status_description": "In Progress",
-      "status_detail": "2:00 - 4th"
+      "status_detail": "0:27 - 4th"
     },
     {
       "away_score": "13",
-      "away_team": "Cleveland Browns",
-      "home_score": "21",
-      "home_team": "New York Giants",
-      "status_description": "In Progress",
-      "status_detail": "0:02 - 4th"
-    },
-    {
-      "away_score": "10",
       "away_team": "Baltimore Ravens",
       "home_score": "13",
       "home_team": "Pittsburgh Steelers",
-      "status_description": "In Progress",
-      "status_detail": "1:26 - 4th"
+      "status_description": "End of Period",
+      "status_detail": "End of OT"
     },
     {
       "away_score": "25",
@@ -30,15 +22,7 @@
       "home_score": "20",
       "home_team": "Tampa Bay Buccaneers",
       "status_description": "In Progress",
-      "status_detail": "3:05 - 4th"
-    },
-    {
-      "away_score": "22",
-      "away_team": "Atlanta Falcons",
-      "home_score": "21",
-      "home_team": "Washington Commanders",
-      "status_description": "In Progress",
-      "status_detail": "0:21 - 4th"
+      "status_detail": "1:50 - 4th"
     },
     {
       "away_score": "20",
@@ -46,7 +30,7 @@
       "home_score": "45",
       "home_team": "Carolina Panthers",
       "status_description": "In Progress",
-      "status_detail": "3:11 - 4th"
+      "status_detail": "0:36 - 4th"
     },
     {
       "away_score": "16",
@@ -54,7 +38,7 @@
       "home_score": "10",
       "home_team": "Houston Texans",
       "status_description": "In Progress",
-      "status_detail": "5:04 - 4th"
+      "status_detail": "2:12 - 4th"
     },
     {
       "away_score": "7",
@@ -65,12 +49,28 @@
       "status_detail": "Final"
     },
     {
+      "away_score": "13",
+      "away_team": "Cleveland Browns",
+      "home_score": "21",
+      "home_team": "New York Giants",
+      "status_description": "Final",
+      "status_detail": "Final"
+    },
+    {
+      "away_score": "22",
+      "away_team": "Atlanta Falcons",
+      "home_score": "21",
+      "home_team": "Washington Commanders",
+      "status_description": "Final",
+      "status_detail": "Final"
+    },
+    {
       "away_score": "0",
       "away_team": "New York Jets",
       "home_score": "0",
       "home_team": "Arizona Cardinals",
-      "status_description": "Scheduled",
-      "status_detail": "12/20 - 4:05 PM EST"
+      "status_description": "In Progress",
+      "status_detail": "14:54 - 1st"
     },
     {
       "away_score": "0",
@@ -167,14 +167,6 @@
     {
       "losses": 5,
       "payoff": 4,
-      "player": "Davey",
-      "team": "Cleveland Browns",
-      "ties": 0,
-      "wins": 8
-    },
-    {
-      "losses": 5,
-      "payoff": 4,
       "player": "Tracy",
       "team": "Pittsburgh Steelers",
       "ties": 0,
@@ -186,7 +178,15 @@
       "player": "Danny & Joyce",
       "team": "New York Giants",
       "ties": 1,
-      "wins": 7
+      "wins": 8
+    },
+    {
+      "losses": 6,
+      "payoff": 6,
+      "player": "Davey",
+      "team": "Cleveland Browns",
+      "ties": 0,
+      "wins": 8
     },
     {
       "losses": 6,
@@ -205,8 +205,8 @@
       "wins": 7
     },
     {
-      "losses": 6,
-      "payoff": 6,
+      "losses": 7,
+      "payoff": 8,
       "player": "Mike",
       "team": "Washington Commanders",
       "ties": 1,
@@ -271,18 +271,18 @@
     {
       "losses": 10,
       "payoff": 14,
-      "player": "Rob",
-      "team": "Philadelphia Eagles",
+      "player": "Gene",
+      "team": "Atlanta Falcons",
       "ties": 0,
       "wins": 4
     },
     {
       "losses": 10,
       "payoff": 14,
-      "player": "Gene",
-      "team": "Atlanta Falcons",
+      "player": "Rob",
+      "team": "Philadelphia Eagles",
       "ties": 0,
-      "wins": 3
+      "wins": 4
     },
     {
       "losses": 10,
