@@ -2,67 +2,67 @@
   "games": [
     {
       "away_score": "0",
-      "away_team": "Miami Dolphins",
-      "home_score": "0",
-      "home_team": "Green Bay Packers",
-      "status_description": "Scheduled",
-      "status_detail": "12/20 - 1:00 PM EST"
-    },
-    {
-      "away_score": "0",
       "away_team": "Indianapolis Colts",
       "home_score": "0",
       "home_team": "Tennessee Titans",
-      "status_description": "Scheduled",
-      "status_detail": "12/20 - 1:00 PM EST"
+      "status_description": "In Progress",
+      "status_detail": "12:32 - 1st"
     },
     {
       "away_score": "0",
       "away_team": "Cleveland Browns",
       "home_score": "0",
       "home_team": "New York Giants",
-      "status_description": "Scheduled",
-      "status_detail": "12/20 - 1:00 PM EST"
-    },
-    {
-      "away_score": "0",
-      "away_team": "Baltimore Ravens",
-      "home_score": "0",
-      "home_team": "Pittsburgh Steelers",
-      "status_description": "Scheduled",
-      "status_detail": "12/20 - 1:00 PM EST"
-    },
-    {
-      "away_score": "0",
-      "away_team": "New Orleans Saints",
-      "home_score": "0",
-      "home_team": "Tampa Bay Buccaneers",
-      "status_description": "Scheduled",
-      "status_detail": "12/20 - 1:00 PM EST"
-    },
-    {
-      "away_score": "0",
-      "away_team": "Atlanta Falcons",
-      "home_score": "0",
-      "home_team": "Washington Commanders",
-      "status_description": "Scheduled",
-      "status_detail": "12/20 - 1:00 PM EST"
-    },
-    {
-      "away_score": "0",
-      "away_team": "Cincinnati Bengals",
-      "home_score": "0",
-      "home_team": "Carolina Panthers",
-      "status_description": "Scheduled",
-      "status_detail": "12/20 - 1:00 PM EST"
+      "status_description": "In Progress",
+      "status_detail": "13:12 - 1st"
     },
     {
       "away_score": "0",
       "away_team": "Jacksonville Jaguars",
       "home_score": "0",
       "home_team": "Houston Texans",
-      "status_description": "Scheduled",
-      "status_detail": "12/20 - 1:00 PM EST"
+      "status_description": "In Progress",
+      "status_detail": "12:59 - 1st"
+    },
+    {
+      "away_score": "0",
+      "away_team": "Miami Dolphins",
+      "home_score": "0",
+      "home_team": "Green Bay Packers",
+      "status_description": "In Progress",
+      "status_detail": "12:29 - 1st"
+    },
+    {
+      "away_score": "0",
+      "away_team": "Baltimore Ravens",
+      "home_score": "0",
+      "home_team": "Pittsburgh Steelers",
+      "status_description": "In Progress",
+      "status_detail": "13:25 - 1st"
+    },
+    {
+      "away_score": "0",
+      "away_team": "New Orleans Saints",
+      "home_score": "0",
+      "home_team": "Tampa Bay Buccaneers",
+      "status_description": "In Progress",
+      "status_detail": "14:12 - 1st"
+    },
+    {
+      "away_score": "0",
+      "away_team": "Atlanta Falcons",
+      "home_score": "0",
+      "home_team": "Washington Commanders",
+      "status_description": "In Progress",
+      "status_detail": "12:45 - 1st"
+    },
+    {
+      "away_score": "0",
+      "away_team": "Cincinnati Bengals",
+      "home_score": "0",
+      "home_team": "Carolina Panthers",
+      "status_description": "In Progress",
+      "status_detail": "12:24 - 1st"
     },
     {
       "away_score": "0",
