@@ -6,23 +6,23 @@
       "home_score": "14",
       "home_team": "Green Bay Packers",
       "status_description": "In Progress",
-      "status_detail": "12:20 - 3rd"
+      "status_detail": "7:29 - 3rd"
     },
     {
       "away_score": "7",
       "away_team": "Indianapolis Colts",
       "home_score": "20",
       "home_team": "Tennessee Titans",
-      "status_description": "Halftime",
-      "status_detail": "Halftime"
+      "status_description": "In Progress",
+      "status_detail": "11:31 - 3rd"
     },
     {
       "away_score": "10",
       "away_team": "Cleveland Browns",
-      "home_score": "0",
+      "home_score": "6",
       "home_team": "New York Giants",
       "status_description": "In Progress",
-      "status_detail": "12:13 - 3rd"
+      "status_detail": "5:52 - 3rd"
     },
     {
       "away_score": "7",
@@ -30,7 +30,7 @@
       "home_score": "10",
       "home_team": "Pittsburgh Steelers",
       "status_description": "In Progress",
-      "status_detail": "13:30 - 3rd"
+      "status_detail": "10:07 - 3rd"
     },
     {
       "away_score": "6",
@@ -38,15 +38,15 @@
       "home_score": "10",
       "home_team": "Tampa Bay Buccaneers",
       "status_description": "In Progress",
-      "status_detail": "12:01 - 3rd"
+      "status_detail": "7:02 - 3rd"
     },
     {
-      "away_score": "0",
+      "away_score": "7",
       "away_team": "Atlanta Falcons",
       "home_score": "7",
       "home_team": "Washington Commanders",
       "status_description": "In Progress",
-      "status_detail": "8:36 - 3rd"
+      "status_detail": "4:40 - 3rd"
     },
     {
       "away_score": "13",
@@ -61,8 +61,8 @@
       "away_team": "Jacksonville Jaguars",
       "home_score": "3",
       "home_team": "Houston Texans",
-      "status_description": "Halftime",
-      "status_detail": "Halftime"
+      "status_description": "In Progress",
+      "status_detail": "15:00 - 3rd"
     },
     {
       "away_score": "0",
