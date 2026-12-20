@@ -1,50 +1,42 @@
 {
   "games": [
     {
-      "away_score": "14",
-      "away_team": "Indianapolis Colts",
-      "home_score": "20",
-      "home_team": "Tennessee Titans",
-      "status_description": "Final",
-      "status_detail": "Final"
-    },
-    {
       "away_score": "13",
       "away_team": "Baltimore Ravens",
       "home_score": "13",
       "home_team": "Pittsburgh Steelers",
       "status_description": "In Progress",
-      "status_detail": "7:03 - OT"
+      "status_detail": "2:00 - OT"
     },
     {
       "away_score": "32",
       "away_team": "New Orleans Saints",
       "home_score": "20",
       "home_team": "Tampa Bay Buccaneers",
-      "status_description": "In Progress",
-      "status_detail": "0:51 - 4th"
-    },
-    {
-      "away_score": "20",
-      "away_team": "Cincinnati Bengals",
-      "home_score": "45",
-      "home_team": "Carolina Panthers",
       "status_description": "Final",
       "status_detail": "Final"
     },
     {
-      "away_score": "16",
-      "away_team": "Jacksonville Jaguars",
-      "home_score": "10",
-      "home_team": "Houston Texans",
+      "away_score": "0",
+      "away_team": "New York Jets",
+      "home_score": "0",
+      "home_team": "Arizona Cardinals",
       "status_description": "In Progress",
-      "status_detail": "End of 4th"
+      "status_detail": "7:06 - 1st"
     },
     {
       "away_score": "7",
       "away_team": "Miami Dolphins",
       "home_score": "28",
       "home_team": "Green Bay Packers",
+      "status_description": "Final",
+      "status_detail": "Final"
+    },
+    {
+      "away_score": "14",
+      "away_team": "Indianapolis Colts",
+      "home_score": "20",
+      "home_team": "Tennessee Titans",
       "status_description": "Final",
       "status_detail": "Final"
     },
@@ -65,28 +57,36 @@
       "status_detail": "Final"
     },
     {
-      "away_score": "0",
-      "away_team": "New York Jets",
-      "home_score": "0",
-      "home_team": "Arizona Cardinals",
-      "status_description": "In Progress",
-      "status_detail": "10:36 - 1st"
+      "away_score": "20",
+      "away_team": "Cincinnati Bengals",
+      "home_score": "45",
+      "home_team": "Carolina Panthers",
+      "status_description": "Final",
+      "status_detail": "Final"
+    },
+    {
+      "away_score": "16",
+      "away_team": "Jacksonville Jaguars",
+      "home_score": "10",
+      "home_team": "Houston Texans",
+      "status_description": "Final",
+      "status_detail": "Final"
     },
     {
       "away_score": "0",
       "away_team": "Denver Broncos",
       "home_score": "0",
       "home_team": "Las Vegas Raiders",
-      "status_description": "Scheduled",
-      "status_detail": "12/20 - 4:25 PM EST"
+      "status_description": "In Progress",
+      "status_detail": "14:13 - 1st"
     },
     {
       "away_score": "0",
       "away_team": "Dallas Cowboys",
       "home_score": "0",
       "home_team": "Los Angeles Rams",
-      "status_description": "Scheduled",
-      "status_detail": "12/20 - 4:25 PM EST"
+      "status_description": "In Progress",
+      "status_detail": "14:20 - 1st"
     },
     {
       "away_score": "0",
@@ -146,7 +146,7 @@
       "player": "Ray & Susan",
       "team": "Jacksonville Jaguars",
       "ties": 0,
-      "wins": 9
+      "wins": 10
     },
     {
       "losses": 4,
@@ -229,8 +229,8 @@
       "wins": 5
     },
     {
-      "losses": 8,
-      "payoff": 10,
+      "losses": 9,
+      "payoff": 12,
       "player": "Angel",
       "team": "Tampa Bay Buccaneers",
       "ties": 0,
@@ -279,18 +279,18 @@
     {
       "losses": 10,
       "payoff": 14,
-      "player": "Rob",
-      "team": "Philadelphia Eagles",
+      "player": "Melissa & Scott",
+      "team": "New Orleans Saints",
       "ties": 0,
       "wins": 4
     },
     {
       "losses": 10,
       "payoff": 14,
-      "player": "Melissa & Scott",
-      "team": "New Orleans Saints",
+      "player": "Rob",
+      "team": "Philadelphia Eagles",
       "ties": 0,
-      "wins": 3
+      "wins": 4
     },
     {
       "losses": 11,
