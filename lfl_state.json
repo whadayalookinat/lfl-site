@@ -5,24 +5,32 @@
       "away_team": "Baltimore Ravens",
       "home_score": "13",
       "home_team": "Pittsburgh Steelers",
-      "status_description": "In Progress",
-      "status_detail": "2:00 - OT"
-    },
-    {
-      "away_score": "32",
-      "away_team": "New Orleans Saints",
-      "home_score": "20",
-      "home_team": "Tampa Bay Buccaneers",
       "status_description": "Final",
-      "status_detail": "Final"
+      "status_detail": "Final/OT"
     },
     {
-      "away_score": "0",
+      "away_score": "10",
       "away_team": "New York Jets",
       "home_score": "0",
       "home_team": "Arizona Cardinals",
       "status_description": "In Progress",
-      "status_detail": "7:06 - 1st"
+      "status_detail": "13:22 - 2nd"
+    },
+    {
+      "away_score": "3",
+      "away_team": "Denver Broncos",
+      "home_score": "3",
+      "home_team": "Las Vegas Raiders",
+      "status_description": "In Progress",
+      "status_detail": "2:55 - 1st"
+    },
+    {
+      "away_score": "0",
+      "away_team": "Dallas Cowboys",
+      "home_score": "0",
+      "home_team": "Los Angeles Rams",
+      "status_description": "In Progress",
+      "status_detail": "3:30 - 1st"
     },
     {
       "away_score": "7",
@@ -49,6 +57,14 @@
       "status_detail": "Final"
     },
     {
+      "away_score": "32",
+      "away_team": "New Orleans Saints",
+      "home_score": "20",
+      "home_team": "Tampa Bay Buccaneers",
+      "status_description": "Final",
+      "status_detail": "Final"
+    },
+    {
       "away_score": "22",
       "away_team": "Atlanta Falcons",
       "home_score": "21",
@@ -71,22 +87,6 @@
       "home_team": "Houston Texans",
       "status_description": "Final",
       "status_detail": "Final"
-    },
-    {
-      "away_score": "0",
-      "away_team": "Denver Broncos",
-      "home_score": "0",
-      "home_team": "Las Vegas Raiders",
-      "status_description": "In Progress",
-      "status_detail": "14:13 - 1st"
-    },
-    {
-      "away_score": "0",
-      "away_team": "Dallas Cowboys",
-      "home_score": "0",
-      "home_team": "Los Angeles Rams",
-      "status_description": "In Progress",
-      "status_detail": "14:20 - 1st"
     },
     {
       "away_score": "0",
@@ -167,16 +167,16 @@
     {
       "losses": 5,
       "payoff": 4,
-      "player": "Tracy",
-      "team": "Pittsburgh Steelers",
-      "ties": 0,
+      "player": "Danny & Joyce",
+      "team": "New York Giants",
+      "ties": 1,
       "wins": 8
     },
     {
       "losses": 5,
       "payoff": 4,
-      "player": "Danny & Joyce",
-      "team": "New York Giants",
+      "player": "Tracy",
+      "team": "Pittsburgh Steelers",
       "ties": 1,
       "wins": 8
     },
@@ -247,17 +247,17 @@
     {
       "losses": 9,
       "payoff": 12,
-      "player": "JohnB",
-      "team": "Baltimore Ravens",
+      "player": "Ryan",
+      "team": "New York Jets",
       "ties": 0,
       "wins": 4
     },
     {
       "losses": 9,
       "payoff": 12,
-      "player": "Ryan",
-      "team": "New York Jets",
-      "ties": 0,
+      "player": "JohnB",
+      "team": "Baltimore Ravens",
+      "ties": 1,
       "wins": 4
     },
     {
