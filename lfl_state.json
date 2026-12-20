@@ -3,10 +3,10 @@
     {
       "away_score": "7",
       "away_team": "Miami Dolphins",
-      "home_score": "7",
+      "home_score": "14",
       "home_team": "Green Bay Packers",
-      "status_description": "In Progress",
-      "status_detail": "1:15 - 2nd"
+      "status_description": "Halftime",
+      "status_detail": "Halftime"
     },
     {
       "away_score": "0",
@@ -14,7 +14,7 @@
       "home_score": "20",
       "home_team": "Tennessee Titans",
       "status_description": "In Progress",
-      "status_detail": "6:47 - 2nd"
+      "status_detail": "2:00 - 2nd"
     },
     {
       "away_score": "10",
@@ -22,7 +22,7 @@
       "home_score": "0",
       "home_team": "New York Giants",
       "status_description": "In Progress",
-      "status_detail": "2:00 - 2nd"
+      "status_detail": "0:12 - 2nd"
     },
     {
       "away_score": "7",
@@ -30,31 +30,31 @@
       "home_score": "3",
       "home_team": "Pittsburgh Steelers",
       "status_description": "In Progress",
-      "status_detail": "2:48 - 2nd"
+      "status_detail": "0:19 - 2nd"
     },
     {
       "away_score": "3",
       "away_team": "New Orleans Saints",
       "home_score": "10",
       "home_team": "Tampa Bay Buccaneers",
-      "status_description": "In Progress",
-      "status_detail": "0:25 - 2nd"
+      "status_description": "Halftime",
+      "status_detail": "Halftime"
     },
     {
       "away_score": "0",
       "away_team": "Atlanta Falcons",
       "home_score": "7",
       "home_team": "Washington Commanders",
-      "status_description": "In Progress",
-      "status_detail": "0:02 - 2nd"
+      "status_description": "Halftime",
+      "status_detail": "Halftime"
     },
     {
       "away_score": "10",
       "away_team": "Cincinnati Bengals",
-      "home_score": "17",
+      "home_score": "24",
       "home_team": "Carolina Panthers",
       "status_description": "In Progress",
-      "status_detail": "3:15 - 2nd"
+      "status_detail": "1:19 - 2nd"
     },
     {
       "away_score": "6",
@@ -62,7 +62,7 @@
       "home_score": "0",
       "home_team": "Houston Texans",
       "status_description": "In Progress",
-      "status_detail": "7:30 - 2nd"
+      "status_detail": "3:19 - 2nd"
     },
     {
       "away_score": "0",
