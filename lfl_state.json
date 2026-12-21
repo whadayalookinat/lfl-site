@@ -1,22 +1,6 @@
 {
   "games": [
     {
-      "away_score": "31",
-      "away_team": "Denver Broncos",
-      "home_score": "30",
-      "home_team": "Las Vegas Raiders",
-      "status_description": "Final",
-      "status_detail": "Final"
-    },
-    {
-      "away_score": "23",
-      "away_team": "Dallas Cowboys",
-      "home_score": "30",
-      "home_team": "Los Angeles Rams",
-      "status_description": "Final",
-      "status_detail": "Final"
-    },
-    {
       "away_score": "7",
       "away_team": "Miami Dolphins",
       "home_score": "28",
@@ -85,6 +69,22 @@
       "away_team": "New York Jets",
       "home_score": "14",
       "home_team": "Arizona Cardinals",
+      "status_description": "Final",
+      "status_detail": "Final"
+    },
+    {
+      "away_score": "31",
+      "away_team": "Denver Broncos",
+      "home_score": "30",
+      "home_team": "Las Vegas Raiders",
+      "status_description": "Final",
+      "status_detail": "Final"
+    },
+    {
+      "away_score": "23",
+      "away_team": "Dallas Cowboys",
+      "home_score": "30",
+      "home_team": "Los Angeles Rams",
       "status_description": "Final",
       "status_detail": "Final"
     },
