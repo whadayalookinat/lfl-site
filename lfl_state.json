@@ -5,8 +5,8 @@
       "away_team": "Detroit Lions",
       "home_score": "24",
       "home_team": "Minnesota Vikings",
-      "status_description": "In Progress",
-      "status_detail": "1:55 - 4th"
+      "status_description": "Final",
+      "status_detail": "Final"
     },
     {
       "away_score": "7",
@@ -130,21 +130,21 @@
       "player": "Christy",
       "team": "Detroit Lions",
       "ties": 0,
-      "wins": 10
-    },
-    {
-      "losses": 3,
-      "payoff": 0,
-      "player": "Rod",
-      "team": "Minnesota Vikings",
-      "ties": 0,
-      "wins": 10
+      "wins": 11
     },
     {
       "losses": 4,
       "payoff": 2,
       "player": "Ray & Susan",
       "team": "Jacksonville Jaguars",
+      "ties": 0,
+      "wins": 10
+    },
+    {
+      "losses": 4,
+      "payoff": 2,
+      "player": "Rod",
+      "team": "Minnesota Vikings",
       "ties": 0,
       "wins": 10
     },
