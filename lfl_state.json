@@ -5,8 +5,8 @@
       "away_team": "New York Jets",
       "home_score": "14",
       "home_team": "Arizona Cardinals",
-      "status_description": "In Progress",
-      "status_detail": "2:00 - 4th"
+      "status_description": "Final",
+      "status_detail": "Final"
     },
     {
       "away_score": "24",
@@ -14,7 +14,7 @@
       "home_score": "30",
       "home_team": "Las Vegas Raiders",
       "status_description": "In Progress",
-      "status_detail": "6:46 - 4th"
+      "status_detail": "1:56 - 4th"
     },
     {
       "away_score": "23",
@@ -22,7 +22,7 @@
       "home_score": "30",
       "home_team": "Los Angeles Rams",
       "status_description": "In Progress",
-      "status_detail": "3:57 - 4th"
+      "status_detail": "2:00 - 4th"
     },
     {
       "away_score": "7",
@@ -231,6 +231,14 @@
     {
       "losses": 9,
       "payoff": 12,
+      "player": "Ryan",
+      "team": "New York Jets",
+      "ties": 0,
+      "wins": 5
+    },
+    {
+      "losses": 9,
+      "payoff": 12,
       "player": "Angel",
       "team": "Tampa Bay Buccaneers",
       "ties": 0,
@@ -239,25 +247,17 @@
     {
       "losses": 9,
       "payoff": 12,
-      "player": "Joselyn",
-      "team": "Arizona Cardinals",
-      "ties": 0,
-      "wins": 4
-    },
-    {
-      "losses": 9,
-      "payoff": 12,
-      "player": "Ryan",
-      "team": "New York Jets",
-      "ties": 0,
-      "wins": 4
-    },
-    {
-      "losses": 9,
-      "payoff": 12,
       "player": "JohnB",
       "team": "Baltimore Ravens",
       "ties": 1,
+      "wins": 4
+    },
+    {
+      "losses": 10,
+      "payoff": 14,
+      "player": "Joselyn",
+      "team": "Arizona Cardinals",
+      "ties": 0,
       "wins": 4
     },
     {
