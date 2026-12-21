@@ -1,14 +1,6 @@
 {
   "games": [
     {
-      "away_score": "27",
-      "away_team": "Detroit Lions",
-      "home_score": "24",
-      "home_team": "Minnesota Vikings",
-      "status_description": "Final",
-      "status_detail": "Final"
-    },
-    {
       "away_score": "7",
       "away_team": "Miami Dolphins",
       "home_score": "28",
@@ -93,6 +85,14 @@
       "away_team": "Dallas Cowboys",
       "home_score": "30",
       "home_team": "Los Angeles Rams",
+      "status_description": "Final",
+      "status_detail": "Final"
+    },
+    {
+      "away_score": "27",
+      "away_team": "Detroit Lions",
+      "home_score": "24",
+      "home_team": "Minnesota Vikings",
       "status_description": "Final",
       "status_detail": "Final"
     },
