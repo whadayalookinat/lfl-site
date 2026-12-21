@@ -1,28 +1,20 @@
 {
   "games": [
     {
-      "away_score": "35",
-      "away_team": "New York Jets",
-      "home_score": "14",
-      "home_team": "Arizona Cardinals",
-      "status_description": "Final",
-      "status_detail": "Final"
-    },
-    {
-      "away_score": "24",
+      "away_score": "31",
       "away_team": "Denver Broncos",
       "home_score": "30",
       "home_team": "Las Vegas Raiders",
-      "status_description": "In Progress",
-      "status_detail": "1:56 - 4th"
+      "status_description": "Final",
+      "status_detail": "Final"
     },
     {
       "away_score": "23",
       "away_team": "Dallas Cowboys",
       "home_score": "30",
       "home_team": "Los Angeles Rams",
-      "status_description": "In Progress",
-      "status_detail": "2:00 - 4th"
+      "status_description": "Final",
+      "status_detail": "Final"
     },
     {
       "away_score": "7",
@@ -85,6 +77,14 @@
       "away_team": "Jacksonville Jaguars",
       "home_score": "10",
       "home_team": "Houston Texans",
+      "status_description": "Final",
+      "status_detail": "Final"
+    },
+    {
+      "away_score": "35",
+      "away_team": "New York Jets",
+      "home_score": "14",
+      "home_team": "Arizona Cardinals",
       "status_description": "Final",
       "status_detail": "Final"
     },
@@ -213,16 +213,16 @@
       "wins": 6
     },
     {
-      "losses": 8,
-      "payoff": 10,
+      "losses": 9,
+      "payoff": 12,
       "player": "Michelle",
       "team": "Dallas Cowboys",
       "ties": 0,
       "wins": 5
     },
     {
-      "losses": 8,
-      "payoff": 10,
+      "losses": 9,
+      "payoff": 12,
       "player": "Corey",
       "team": "Las Vegas Raiders",
       "ties": 0,
