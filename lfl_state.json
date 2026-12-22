@@ -1,14 +1,6 @@
 {
   "games": [
     {
-      "away_score": "23",
-      "away_team": "New England Patriots",
-      "home_score": "20",
-      "home_team": "Kansas City Chiefs",
-      "status_description": "Final",
-      "status_detail": "Final"
-    },
-    {
       "away_score": "31",
       "away_team": "San Francisco 49ers",
       "home_score": "21",
@@ -117,6 +109,14 @@
       "away_team": "Detroit Lions",
       "home_score": "24",
       "home_team": "Minnesota Vikings",
+      "status_description": "Final",
+      "status_detail": "Final"
+    },
+    {
+      "away_score": "23",
+      "away_team": "New England Patriots",
+      "home_score": "20",
+      "home_team": "Kansas City Chiefs",
       "status_description": "Final",
       "status_detail": "Final"
     }
