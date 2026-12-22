@@ -1,12 +1,12 @@
 {
   "games": [
     {
-      "away_score": "16",
+      "away_score": "23",
       "away_team": "New England Patriots",
       "home_score": "20",
       "home_team": "Kansas City Chiefs",
-      "status_description": "In Progress",
-      "status_detail": "0:23 - 4th"
+      "status_description": "Final",
+      "status_detail": "Final"
     },
     {
       "away_score": "31",
@@ -149,18 +149,18 @@
       "wins": 10
     },
     {
-      "losses": 4,
-      "payoff": 2,
-      "player": "Dave & Michelle",
-      "team": "Kansas City Chiefs",
+      "losses": 5,
+      "payoff": 4,
+      "player": "CB",
+      "team": "Cincinnati Bengals",
       "ties": 0,
       "wins": 9
     },
     {
       "losses": 5,
       "payoff": 4,
-      "player": "CB",
-      "team": "Cincinnati Bengals",
+      "player": "Dave & Michelle",
+      "team": "Kansas City Chiefs",
       "ties": 0,
       "wins": 9
     },
