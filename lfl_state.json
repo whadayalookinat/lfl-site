@@ -1,20 +1,20 @@
 {
   "games": [
     {
-      "away_score": "17",
-      "away_team": "Houston Texans",
-      "home_score": "13",
-      "home_team": "Philadelphia Eagles",
-      "status_description": "Final",
-      "status_detail": "Final"
-    },
-    {
       "away_score": "0",
       "away_team": "Green Bay Packers",
       "home_score": "0",
       "home_team": "Chicago Bears",
       "status_description": "Scheduled",
       "status_detail": "12/25 - 1:00 PM EST"
+    },
+    {
+      "away_score": "17",
+      "away_team": "Houston Texans",
+      "home_score": "13",
+      "home_team": "Philadelphia Eagles",
+      "status_description": "Final",
+      "status_detail": "Final"
     },
     {
       "away_score": "0",
