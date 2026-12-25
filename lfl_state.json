@@ -5,8 +5,8 @@
       "away_team": "Houston Texans",
       "home_score": "13",
       "home_team": "Philadelphia Eagles",
-      "status_description": "In Progress",
-      "status_detail": "0:46 - 4th"
+      "status_description": "Final",
+      "status_detail": "Final"
     },
     {
       "away_score": "0",
@@ -277,8 +277,8 @@
       "wins": 4
     },
     {
-      "losses": 10,
-      "payoff": 14,
+      "losses": 11,
+      "payoff": 16,
       "player": "Rob",
       "team": "Philadelphia Eagles",
       "ties": 0,
