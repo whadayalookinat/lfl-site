@@ -1,12 +1,12 @@
 {
   "games": [
     {
-      "away_score": "7",
+      "away_score": "10",
       "away_team": "Green Bay Packers",
       "home_score": "7",
       "home_team": "Chicago Bears",
-      "status_description": "In Progress",
-      "status_detail": "4:07 - 2nd"
+      "status_description": "Halftime",
+      "status_detail": "Halftime"
     },
     {
       "away_score": "17",
