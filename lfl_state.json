@@ -5,8 +5,8 @@
       "away_team": "Green Bay Packers",
       "home_score": "21",
       "home_team": "Chicago Bears",
-      "status_description": "In Progress",
-      "status_detail": "1:16 - 4th"
+      "status_description": "Final",
+      "status_detail": "Final"
     },
     {
       "away_score": "17",
@@ -189,8 +189,8 @@
       "wins": 8
     },
     {
-      "losses": 6,
-      "payoff": 6,
+      "losses": 7,
+      "payoff": 8,
       "player": "Doug",
       "team": "Green Bay Packers",
       "ties": 0,
