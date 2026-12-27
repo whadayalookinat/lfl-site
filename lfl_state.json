@@ -5,8 +5,8 @@
       "away_team": "Washington Commanders",
       "home_score": "10",
       "home_team": "Minnesota Vikings",
-      "status_description": "In Progress",
-      "status_detail": "1:57 - 4th"
+      "status_description": "Final",
+      "status_detail": "Final"
     },
     {
       "away_score": "41",
@@ -133,18 +133,18 @@
       "wins": 10
     },
     {
-      "losses": 4,
-      "payoff": 2,
-      "player": "Rod",
-      "team": "Minnesota Vikings",
+      "losses": 5,
+      "payoff": 4,
+      "player": "CB",
+      "team": "Cincinnati Bengals",
       "ties": 0,
       "wins": 10
     },
     {
       "losses": 5,
       "payoff": 4,
-      "player": "CB",
-      "team": "Cincinnati Bengals",
+      "player": "Rod",
+      "team": "Minnesota Vikings",
       "ties": 0,
       "wins": 10
     },
@@ -202,7 +202,7 @@
       "player": "Mike",
       "team": "Washington Commanders",
       "ties": 1,
-      "wins": 6
+      "wins": 7
     },
     {
       "losses": 9,
