@@ -3,18 +3,26 @@
     {
       "away_score": "20",
       "away_team": "Cleveland Browns",
-      "home_score": "20",
+      "home_score": "23",
       "home_team": "Baltimore Ravens",
-      "status_description": "In Progress",
-      "status_detail": "1:14 - OT"
+      "status_description": "Final",
+      "status_detail": "Final/OT"
     },
     {
       "away_score": "0",
       "away_team": "Tennessee Titans",
-      "home_score": "0",
+      "home_score": "3",
       "home_team": "Las Vegas Raiders",
       "status_description": "In Progress",
-      "status_detail": "5:03 - 1st"
+      "status_detail": "1:18 - 1st"
+    },
+    {
+      "away_score": "3",
+      "away_team": "San Francisco 49ers",
+      "home_score": "0",
+      "home_team": "Kansas City Chiefs",
+      "status_description": "In Progress",
+      "status_detail": "7:38 - 1st"
     },
     {
       "away_score": "26",
@@ -55,14 +63,6 @@
       "home_team": "Pittsburgh Steelers",
       "status_description": "Final",
       "status_detail": "Final"
-    },
-    {
-      "away_score": "0",
-      "away_team": "San Francisco 49ers",
-      "home_score": "0",
-      "home_team": "Kansas City Chiefs",
-      "status_description": "In Progress",
-      "status_detail": "14:28 - 1st"
     },
     {
       "away_score": "0",
@@ -175,17 +175,17 @@
     {
       "losses": 6,
       "payoff": 6,
-      "player": "Davey",
-      "team": "Cleveland Browns",
-      "ties": 0,
-      "wins": 8
-    },
-    {
-      "losses": 6,
-      "payoff": 6,
       "player": "Tracy",
       "team": "Pittsburgh Steelers",
       "ties": 1,
+      "wins": 8
+    },
+    {
+      "losses": 7,
+      "payoff": 8,
+      "player": "Davey",
+      "team": "Cleveland Browns",
+      "ties": 0,
       "wins": 8
     },
     {
@@ -242,7 +242,7 @@
       "player": "JohnB",
       "team": "Baltimore Ravens",
       "ties": 1,
-      "wins": 4
+      "wins": 5
     },
     {
       "losses": 10,
