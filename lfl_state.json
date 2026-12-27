@@ -5,8 +5,8 @@
       "away_team": "Tennessee Titans",
       "home_score": "13",
       "home_team": "Las Vegas Raiders",
-      "status_description": "Halftime",
-      "status_detail": "Halftime"
+      "status_description": "In Progress",
+      "status_detail": "13:31 - 3rd"
     },
     {
       "away_score": "6",
@@ -14,7 +14,7 @@
       "home_score": "6",
       "home_team": "Kansas City Chiefs",
       "status_description": "In Progress",
-      "status_detail": "3:44 - 2nd"
+      "status_detail": "0:40 - 2nd"
     },
     {
       "away_score": "26",
