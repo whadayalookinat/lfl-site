@@ -1,6 +1,22 @@
 {
   "games": [
     {
+      "away_score": "20",
+      "away_team": "Cleveland Browns",
+      "home_score": "20",
+      "home_team": "Baltimore Ravens",
+      "status_description": "In Progress",
+      "status_detail": "1:14 - OT"
+    },
+    {
+      "away_score": "0",
+      "away_team": "Tennessee Titans",
+      "home_score": "0",
+      "home_team": "Las Vegas Raiders",
+      "status_description": "In Progress",
+      "status_detail": "5:03 - 1st"
+    },
+    {
       "away_score": "26",
       "away_team": "Tampa Bay Buccaneers",
       "home_score": "9",
@@ -25,22 +41,6 @@
       "status_detail": "Final"
     },
     {
-      "away_score": "16",
-      "away_team": "Carolina Panthers",
-      "home_score": "6",
-      "home_team": "Pittsburgh Steelers",
-      "status_description": "Final",
-      "status_detail": "Final"
-    },
-    {
-      "away_score": "20",
-      "away_team": "Cleveland Browns",
-      "home_score": "20",
-      "home_team": "Baltimore Ravens",
-      "status_description": "In Progress",
-      "status_detail": "7:34 - OT"
-    },
-    {
       "away_score": "0",
       "away_team": "New England Patriots",
       "home_score": "34",
@@ -49,20 +49,20 @@
       "status_detail": "Final"
     },
     {
-      "away_score": "0",
-      "away_team": "Tennessee Titans",
-      "home_score": "0",
-      "home_team": "Las Vegas Raiders",
-      "status_description": "In Progress",
-      "status_detail": "9:11 - 1st"
+      "away_score": "16",
+      "away_team": "Carolina Panthers",
+      "home_score": "6",
+      "home_team": "Pittsburgh Steelers",
+      "status_description": "Final",
+      "status_detail": "Final"
     },
     {
       "away_score": "0",
       "away_team": "San Francisco 49ers",
       "home_score": "0",
       "home_team": "Kansas City Chiefs",
-      "status_description": "Scheduled",
-      "status_detail": "12/27 - 4:25 PM EST"
+      "status_description": "In Progress",
+      "status_detail": "14:28 - 1st"
     },
     {
       "away_score": "0",
