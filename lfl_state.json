@@ -1,12 +1,12 @@
 {
   "games": [
     {
-      "away_score": "23",
+      "away_score": "26",
       "away_team": "Tampa Bay Buccaneers",
       "home_score": "9",
       "home_team": "Atlanta Falcons",
       "status_description": "In Progress",
-      "status_detail": "3:56 - 4th"
+      "status_detail": "2:58 - 4th"
     },
     {
       "away_score": "19",
@@ -14,7 +14,7 @@
       "home_score": "20",
       "home_team": "Miami Dolphins",
       "status_description": "In Progress",
-      "status_detail": "4:44 - 4th"
+      "status_detail": "1:38 - 4th"
     },
     {
       "away_score": "16",
@@ -22,31 +22,31 @@
       "home_score": "38",
       "home_team": "New Orleans Saints",
       "status_description": "In Progress",
-      "status_detail": "10:02 - 4th"
-    },
-    {
-      "away_score": "0",
-      "away_team": "New England Patriots",
-      "home_score": "31",
-      "home_team": "New York Jets",
-      "status_description": "In Progress",
-      "status_detail": "5:24 - 4th"
+      "status_detail": "5:51 - 4th"
     },
     {
       "away_score": "16",
       "away_team": "Carolina Panthers",
-      "home_score": "0",
+      "home_score": "6",
       "home_team": "Pittsburgh Steelers",
       "status_description": "In Progress",
-      "status_detail": "7:53 - 4th"
+      "status_detail": "4:47 - 4th"
     },
     {
-      "away_score": "6",
+      "away_score": "20",
       "away_team": "Cleveland Browns",
       "home_score": "20",
       "home_team": "Baltimore Ravens",
       "status_description": "In Progress",
-      "status_detail": "2:15 - 4th"
+      "status_detail": "1:37 - 4th"
+    },
+    {
+      "away_score": "0",
+      "away_team": "New England Patriots",
+      "home_score": "34",
+      "home_team": "New York Jets",
+      "status_description": "Final",
+      "status_detail": "Final"
     },
     {
       "away_score": "0",
@@ -207,6 +207,14 @@
     {
       "losses": 9,
       "payoff": 12,
+      "player": "Ryan",
+      "team": "New York Jets",
+      "ties": 0,
+      "wins": 6
+    },
+    {
+      "losses": 9,
+      "payoff": 12,
       "player": "Michelle",
       "team": "Dallas Cowboys",
       "ties": 0,
@@ -217,14 +225,6 @@
       "payoff": 12,
       "player": "Corey",
       "team": "Las Vegas Raiders",
-      "ties": 0,
-      "wins": 5
-    },
-    {
-      "losses": 9,
-      "payoff": 12,
-      "player": "Ryan",
-      "team": "New York Jets",
       "ties": 0,
       "wins": 5
     },
