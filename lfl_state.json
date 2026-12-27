@@ -3,10 +3,10 @@
     {
       "away_score": "41",
       "away_team": "Cincinnati Bengals",
-      "home_score": "16",
+      "home_score": "23",
       "home_team": "Indianapolis Colts",
-      "status_description": "In Progress",
-      "status_detail": "3:42 - 4th"
+      "status_description": "Final",
+      "status_detail": "Final"
     },
     {
       "away_score": "0",
@@ -146,7 +146,7 @@
       "player": "CB",
       "team": "Cincinnati Bengals",
       "ties": 0,
-      "wins": 9
+      "wins": 10
     },
     {
       "losses": 5,
@@ -263,16 +263,16 @@
     {
       "losses": 10,
       "payoff": 14,
-      "player": "Marina & Matt",
-      "team": "Indianapolis Colts",
+      "player": "Melissa & Scott",
+      "team": "New Orleans Saints",
       "ties": 0,
       "wins": 4
     },
     {
-      "losses": 10,
-      "payoff": 14,
-      "player": "Melissa & Scott",
-      "team": "New Orleans Saints",
+      "losses": 11,
+      "payoff": 16,
+      "player": "Marina & Matt",
+      "team": "Indianapolis Colts",
       "ties": 0,
       "wins": 4
     },
