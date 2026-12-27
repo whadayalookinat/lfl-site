@@ -13,24 +13,24 @@
       "away_team": "Los Angeles Chargers",
       "home_score": "20",
       "home_team": "Miami Dolphins",
-      "status_description": "In Progress",
-      "status_detail": "0:23 - 4th"
+      "status_description": "Final",
+      "status_detail": "Final"
     },
     {
       "away_score": "16",
       "away_team": "Arizona Cardinals",
       "home_score": "41",
       "home_team": "New Orleans Saints",
-      "status_description": "In Progress",
-      "status_detail": "2:00 - 4th"
+      "status_description": "Final",
+      "status_detail": "Final"
     },
     {
       "away_score": "16",
       "away_team": "Carolina Panthers",
       "home_score": "6",
       "home_team": "Pittsburgh Steelers",
-      "status_description": "In Progress",
-      "status_detail": "1:17 - 4th"
+      "status_description": "Final",
+      "status_detail": "Final"
     },
     {
       "away_score": "20",
@@ -38,7 +38,7 @@
       "home_score": "20",
       "home_team": "Baltimore Ravens",
       "status_description": "In Progress",
-      "status_detail": "0:13 - 4th"
+      "status_detail": "7:34 - OT"
     },
     {
       "away_score": "0",
@@ -54,7 +54,7 @@
       "home_score": "0",
       "home_team": "Las Vegas Raiders",
       "status_description": "In Progress",
-      "status_detail": "15:00 - 1st"
+      "status_detail": "9:11 - 1st"
     },
     {
       "away_score": "0",
@@ -165,20 +165,12 @@
       "wins": 8
     },
     {
-      "losses": 5,
-      "payoff": 4,
-      "player": "Tracy",
-      "team": "Pittsburgh Steelers",
-      "ties": 1,
-      "wins": 8
-    },
-    {
       "losses": 6,
       "payoff": 6,
       "player": "Leslie",
       "team": "Carolina Panthers",
       "ties": 0,
-      "wins": 8
+      "wins": 9
     },
     {
       "losses": 6,
@@ -186,6 +178,14 @@
       "player": "Davey",
       "team": "Cleveland Browns",
       "ties": 0,
+      "wins": 8
+    },
+    {
+      "losses": 6,
+      "payoff": 6,
+      "player": "Tracy",
+      "team": "Pittsburgh Steelers",
+      "ties": 1,
       "wins": 8
     },
     {
@@ -247,16 +247,16 @@
     {
       "losses": 10,
       "payoff": 14,
-      "player": "Joselyn",
-      "team": "Arizona Cardinals",
-      "ties": 0,
-      "wins": 4
-    },
-    {
-      "losses": 10,
-      "payoff": 14,
       "player": "Melissa & Scott",
       "team": "New Orleans Saints",
+      "ties": 0,
+      "wins": 5
+    },
+    {
+      "losses": 11,
+      "payoff": 16,
+      "player": "Joselyn",
+      "team": "Arizona Cardinals",
       "ties": 0,
       "wins": 4
     },
@@ -298,11 +298,11 @@
       "player": "Tom",
       "team": "Los Angeles Chargers",
       "ties": 0,
-      "wins": 2
+      "wins": 3
     },
     {
-      "losses": 13,
-      "payoff": 20,
+      "losses": 14,
+      "payoff": 22,
       "player": "Chris",
       "team": "Miami Dolphins",
       "ties": 0,
