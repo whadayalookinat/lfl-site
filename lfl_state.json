@@ -5,8 +5,8 @@
       "away_team": "Tampa Bay Buccaneers",
       "home_score": "9",
       "home_team": "Atlanta Falcons",
-      "status_description": "In Progress",
-      "status_detail": "2:00 - 4th"
+      "status_description": "Final",
+      "status_detail": "Final"
     },
     {
       "away_score": "22",
@@ -14,15 +14,31 @@
       "home_score": "20",
       "home_team": "Miami Dolphins",
       "status_description": "In Progress",
-      "status_detail": "1:35 - 4th"
+      "status_detail": "0:23 - 4th"
     },
     {
       "away_score": "16",
       "away_team": "Arizona Cardinals",
-      "home_score": "38",
+      "home_score": "41",
       "home_team": "New Orleans Saints",
       "status_description": "In Progress",
-      "status_detail": "3:41 - 4th"
+      "status_detail": "2:00 - 4th"
+    },
+    {
+      "away_score": "16",
+      "away_team": "Carolina Panthers",
+      "home_score": "6",
+      "home_team": "Pittsburgh Steelers",
+      "status_description": "In Progress",
+      "status_detail": "1:17 - 4th"
+    },
+    {
+      "away_score": "20",
+      "away_team": "Cleveland Browns",
+      "home_score": "20",
+      "home_team": "Baltimore Ravens",
+      "status_description": "In Progress",
+      "status_detail": "0:13 - 4th"
     },
     {
       "away_score": "0",
@@ -33,28 +49,12 @@
       "status_detail": "Final"
     },
     {
-      "away_score": "16",
-      "away_team": "Carolina Panthers",
-      "home_score": "6",
-      "home_team": "Pittsburgh Steelers",
-      "status_description": "In Progress",
-      "status_detail": "2:32 - 4th"
-    },
-    {
-      "away_score": "20",
-      "away_team": "Cleveland Browns",
-      "home_score": "20",
-      "home_team": "Baltimore Ravens",
-      "status_description": "In Progress",
-      "status_detail": "1:31 - 4th"
-    },
-    {
       "away_score": "0",
       "away_team": "Tennessee Titans",
       "home_score": "0",
       "home_team": "Las Vegas Raiders",
-      "status_description": "Scheduled",
-      "status_detail": "12/27 - 4:05 PM EST"
+      "status_description": "In Progress",
+      "status_detail": "15:00 - 1st"
     },
     {
       "away_score": "0",
@@ -215,6 +215,14 @@
     {
       "losses": 9,
       "payoff": 12,
+      "player": "Angel",
+      "team": "Tampa Bay Buccaneers",
+      "ties": 0,
+      "wins": 6
+    },
+    {
+      "losses": 9,
+      "payoff": 12,
       "player": "Michelle",
       "team": "Dallas Cowboys",
       "ties": 0,
@@ -225,14 +233,6 @@
       "payoff": 12,
       "player": "Corey",
       "team": "Las Vegas Raiders",
-      "ties": 0,
-      "wins": 5
-    },
-    {
-      "losses": 9,
-      "payoff": 12,
-      "player": "Angel",
-      "team": "Tampa Bay Buccaneers",
       "ties": 0,
       "wins": 5
     },
@@ -255,16 +255,16 @@
     {
       "losses": 10,
       "payoff": 14,
-      "player": "Gene",
-      "team": "Atlanta Falcons",
+      "player": "Melissa & Scott",
+      "team": "New Orleans Saints",
       "ties": 0,
       "wins": 4
     },
     {
-      "losses": 10,
-      "payoff": 14,
-      "player": "Melissa & Scott",
-      "team": "New Orleans Saints",
+      "losses": 11,
+      "payoff": 16,
+      "player": "Gene",
+      "team": "Atlanta Falcons",
       "ties": 0,
       "wins": 4
     },
