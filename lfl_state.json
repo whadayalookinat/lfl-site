@@ -1,18 +1,18 @@
 {
   "games": [
     {
-      "away_score": "17",
-      "away_team": "Washington Commanders",
-      "home_score": "10",
-      "home_team": "Minnesota Vikings",
-      "status_description": "Final",
-      "status_detail": "Final"
-    },
-    {
       "away_score": "41",
       "away_team": "Cincinnati Bengals",
       "home_score": "23",
       "home_team": "Indianapolis Colts",
+      "status_description": "Final",
+      "status_detail": "Final"
+    },
+    {
+      "away_score": "17",
+      "away_team": "Washington Commanders",
+      "home_score": "10",
+      "home_team": "Minnesota Vikings",
       "status_description": "Final",
       "status_detail": "Final"
     },
