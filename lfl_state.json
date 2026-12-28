@@ -1,14 +1,6 @@
 {
   "games": [
     {
-      "away_score": "9",
-      "away_team": "San Francisco 49ers",
-      "home_score": "20",
-      "home_team": "Kansas City Chiefs",
-      "status_description": "In Progress",
-      "status_detail": "1:50 - 4th"
-    },
-    {
       "away_score": "26",
       "away_team": "Tampa Bay Buccaneers",
       "home_score": "9",
@@ -61,6 +53,14 @@
       "away_team": "Tennessee Titans",
       "home_score": "16",
       "home_team": "Las Vegas Raiders",
+      "status_description": "Final",
+      "status_detail": "Final"
+    },
+    {
+      "away_score": "9",
+      "away_team": "San Francisco 49ers",
+      "home_score": "20",
+      "home_team": "Kansas City Chiefs",
       "status_description": "Final",
       "status_detail": "Final"
     },
@@ -143,18 +143,18 @@
     {
       "losses": 5,
       "payoff": 4,
-      "player": "Rod",
-      "team": "Minnesota Vikings",
+      "player": "Dave & Michelle",
+      "team": "Kansas City Chiefs",
       "ties": 0,
       "wins": 10
     },
     {
       "losses": 5,
       "payoff": 4,
-      "player": "Dave & Michelle",
-      "team": "Kansas City Chiefs",
+      "player": "Rod",
+      "team": "Minnesota Vikings",
       "ties": 0,
-      "wins": 9
+      "wins": 10
     },
     {
       "losses": 5,
