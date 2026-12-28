@@ -5,8 +5,8 @@
       "away_team": "Tennessee Titans",
       "home_score": "16",
       "home_team": "Las Vegas Raiders",
-      "status_description": "In Progress",
-      "status_detail": "0:39 - 4th"
+      "status_description": "Final",
+      "status_detail": "Final"
     },
     {
       "away_score": "9",
@@ -14,7 +14,7 @@
       "home_score": "20",
       "home_team": "Kansas City Chiefs",
       "status_description": "In Progress",
-      "status_detail": "3:32 - 4th"
+      "status_detail": "3:22 - 4th"
     },
     {
       "away_score": "26",
@@ -207,6 +207,14 @@
     {
       "losses": 9,
       "payoff": 12,
+      "player": "Corey",
+      "team": "Las Vegas Raiders",
+      "ties": 0,
+      "wins": 6
+    },
+    {
+      "losses": 9,
+      "payoff": 12,
       "player": "Ryan",
       "team": "New York Jets",
       "ties": 0,
@@ -225,14 +233,6 @@
       "payoff": 12,
       "player": "Michelle",
       "team": "Dallas Cowboys",
-      "ties": 0,
-      "wins": 5
-    },
-    {
-      "losses": 9,
-      "payoff": 12,
-      "player": "Corey",
-      "team": "Las Vegas Raiders",
       "ties": 0,
       "wins": 5
     },
@@ -285,18 +285,18 @@
       "wins": 4
     },
     {
-      "losses": 11,
-      "payoff": 16,
-      "player": "Christine",
-      "team": "Tennessee Titans",
+      "losses": 12,
+      "payoff": 18,
+      "player": "Tom",
+      "team": "Los Angeles Chargers",
       "ties": 0,
       "wins": 3
     },
     {
       "losses": 12,
       "payoff": 18,
-      "player": "Tom",
-      "team": "Los Angeles Chargers",
+      "player": "Christine",
+      "team": "Tennessee Titans",
       "ties": 0,
       "wins": 3
     },
