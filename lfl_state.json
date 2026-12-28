@@ -1,6 +1,14 @@
 {
   "games": [
     {
+      "away_score": "7",
+      "away_team": "Jacksonville Jaguars",
+      "home_score": "0",
+      "home_team": "Dallas Cowboys",
+      "status_description": "In Progress",
+      "status_detail": "11:16 - 1st"
+    },
+    {
       "away_score": "26",
       "away_team": "Tampa Bay Buccaneers",
       "home_score": "9",
@@ -63,14 +71,6 @@
       "home_team": "Kansas City Chiefs",
       "status_description": "Final",
       "status_detail": "Final"
-    },
-    {
-      "away_score": "0",
-      "away_team": "Jacksonville Jaguars",
-      "home_score": "0",
-      "home_team": "Dallas Cowboys",
-      "status_description": "In Progress",
-      "status_detail": "13:48 - 1st"
     },
     {
       "away_score": "17",
