@@ -5,8 +5,8 @@
       "away_team": "New York Giants",
       "home_score": "17",
       "home_team": "Detroit Lions",
-      "status_description": "In Progress",
-      "status_detail": "0:28 - 4th"
+      "status_description": "Final",
+      "status_detail": "Final"
     },
     {
       "away_score": "17",
@@ -122,7 +122,7 @@
       "player": "Christy",
       "team": "Detroit Lions",
       "ties": 0,
-      "wins": 11
+      "wins": 12
     },
     {
       "losses": 4,
@@ -157,20 +157,20 @@
       "wins": 10
     },
     {
-      "losses": 5,
-      "payoff": 4,
-      "player": "Danny & Joyce",
-      "team": "New York Giants",
-      "ties": 1,
-      "wins": 8
-    },
-    {
       "losses": 6,
       "payoff": 6,
       "player": "Leslie",
       "team": "Carolina Panthers",
       "ties": 0,
       "wins": 9
+    },
+    {
+      "losses": 6,
+      "payoff": 6,
+      "player": "Danny & Joyce",
+      "team": "New York Giants",
+      "ties": 1,
+      "wins": 8
     },
     {
       "losses": 6,
